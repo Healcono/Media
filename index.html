@@ -1,0 +1,2098 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سواد سلامت رسانه‌ای | دکتر فاطمه زارعی</title>
+    
+    <!-- External Dependencies -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Vazirmatn', 'sans-serif'] },
+                    colors: {
+                        nude: {
+                            50: '#fdfbf7', 100: '#f7f2ea', 200: '#eee4d5', 300: '#e0d1bc',
+                            400: '#ccb59a', 500: '#b89a7a', 600: '#a38161', 700: '#89684f',
+                            800: '#715543', 900: '#5c4639', 950: '#32251e',
+                        },
+                        health: {
+                            50: '#f0fdf4', 100: '#dcfce7', 200: '#bbf7d0', 300: '#86efac',
+                            400: '#4ade80', 500: '#22c55e', 600: '#16a34a', 700: '#15803d',
+                            800: '#166534', 900: '#14532d', 950: '#052e16',
+                        }
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-out forwards',
+                        'fade-in-up': 'fadeInUp 0.5s ease-out forwards',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { background-color: #fdfbf7; color: #32251e; margin: 0; padding: 0; font-family: 'Vazirmatn', sans-serif; -webkit-font-smoothing: antialiased; }
+        
+        /* Custom Scrollbar */
+        .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #e0d1bc; border-radius: 10px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #ccb59a; }
+        
+        /* Hide Scrollbar for Tabs */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+        .aparat-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 1rem; background: #1a1a1a; margin-bottom: 2rem; box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); }
+        .aparat-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+        
+        /* Typography for Content */
+        .prose h3 { color: #14532d; font-weight: 800; font-size: 1.5rem; margin-top: 2rem; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+        .prose p { line-height: 2; margin-bottom: 1.5rem; text-align: justify; color: #334155; }
+        .prose strong { color: #166534; font-weight: 700; }
+        .prose ul { list-style-type: disc; padding-right: 1.5rem; margin-bottom: 1.5rem; color: #334155; }
+        .prose li { margin-bottom: 0.5rem; }
+    </style>
+</head>
+<body class="overflow-hidden">
+
+    <div id="app-root" class="flex h-screen overflow-hidden bg-slate-50 relative">
+        <!-- Content will be injected here by JavaScript -->
+    </div>
+
+    <script>
+        // --- DATA ---
+        const sessions = [
+            {
+                id: 1,
+                title: "پارادایم جدید در سلامت عمومی",
+                description: "گذار از سواد سنتی به سواد دیجیتال و بررسی پدیده اینفودمیک.",
+                videoUrl: "https://www.aparat.com/video/video/embed/videohash/5bIwd/vt/frame",
+                content: `
+                    <div class="space-y-8 animate-fade-in">
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4 flex items-center gap-2">
+                                ۱. مقدمه: گذار از سواد سنتی به سواد دیجیتال
+                            </h3>
+                            <p>
+                                در دهه‌های گذشته، سواد سلامت تنها به توانایی خواندن نسخه‌ها یا درک دستورالعمل‌های پزشک محدود می‌شد. اما با ظهور عصر دیجیتال و درهم‌تنیدگی رسانه‌ها با زیست‌جهان انسان، مفهوم جدیدی به نام <strong>سواد سلامت رسانه‌ای (Media Health Literacy)</strong> متولد شد.
+                            </p>
+                            <p>
+                                امروزه رسانه‌ها دیگر صرفاً ابزار انتقال پیام نیستند، بلکه سازنده واقعیت‌های سلامت محور هستند. دانشجویان علوم پزشکی و پیراپزشکی باید بدانند که بیمارِ امروز، پیش از ملاقات با پزشک، در «اتاق‌های انتظار مجازی» و «شبکه‌های اجتماعی» با انبوهی از داده‌ها مواجه شده است که لزوماً همگی علمی نیستند.
+                            </p>
+                        </section>
+
+                        <div class="bg-health-50 border-r-4 border-health-500 p-6 rounded-l-2xl my-6">
+                            <strong class="text-health-900 block mb-2 text-lg">سواد سلامت رسانه‌ای (MHL)</strong>
+                            <p class="text-health-950 m-0">نقطه‌ی تلاقی سواد سلامت و سواد رسانه‌ای که به معنای مهارتِ واکاوی نقادانه‌ی پیام‌های سلامتی است که از فیلتر رسانه‌های جمعی و اجتماعی عبور کرده‌اند.</p>
+                        </div>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">۳. پدیده اینفودمیک (Infodemic) و سلامت عمومی</h3>
+                            <p>
+                                واژه‌ی <strong>Infodemic</strong> به معنای شیوع بیش از حد اطلاعات (درست یا نادرست) در حین یک اپیدمی است. در اینفودمیک، ما با سه نوع اختلال اطلاعاتی روبرو هستیم:
+                            </p>
+                            <div class="grid md:grid-cols-3 gap-4 mt-6">
+                                <div class="bg-blue-50 p-5 rounded-2xl border border-blue-100 text-sm text-blue-950">
+                                    <strong class="text-blue-900 block mb-1">Mis-information</strong>
+                                    اطلاعات نادرستی که بدون نیت بد منتشر می‌شوند.
+                                </div>
+                                <div class="bg-red-50 p-5 rounded-2xl border border-red-100 text-sm text-red-950">
+                                    <strong class="text-red-900 block mb-1">Dis-information</strong>
+                                    اطلاعات غلطی که به عمد برای فریب دادن تولید می‌شوند.
+                                </div>
+                                <div class="bg-orange-50 p-5 rounded-2xl border border-orange-100 text-sm text-orange-950">
+                                    <strong class="text-orange-900 block mb-1">Mal-information</strong>
+                                    اطلاعات درستی که برای آسیب زدن منتشر می‌شوند.
+                                </div>
+                            </div>
+                        </section>
+
+                        <section class="bg-slate-900 text-white p-8 rounded-3xl shadow-xl mt-8">
+                            <h4 class="text-white font-bold mb-4">تامل نقادانه:</h4>
+                            <p class="text-white">
+                                آخرین باری که یک خبر سلامتی را در اینستاگرام دیدید و بدون تحقیق برای دیگران فرستادید کی بود؟ چه عاملی باعث شد به آن اعتماد کنید؟ رنگ‌بندی صفحه؟ تعداد لایک‌ها؟ یا عنوان دکتر؟
+                            </p>
+                        </section>
+                    </div>
+                `,
+                imageUrl: "https://images.unsplash.com/photo-1576091160550-2173dad99901?auto=format&fit=crop&q=80&w=1000",
+                visualAnalysisPrompt: "آخرین باری که یک خبر سلامتی را در اینستاگرام دیدید و بدون تحقیق برای دیگران فرستادید کی بود؟ چه عاملی باعث شد به آن اعتماد کنید؟",
+                factOrMyth: [
+                    {
+                        id: 1,
+                        statement: "تکرار یک خبر در چندین کانال مختلف، نشان‌دهنده صحت آن خبر است.",
+                        isFact: false,
+                        explanation: "خیر، این پدیده «اثر حقیقت واهی» نام دارد. تکرار یک دروغ آن را تبدیل به حقیقت نمی‌کند."
+                    }
+                ],
+                quiz: [
+                    {
+                        id: 1,
+                        text: "کدام گزینه تعریف صحیحی از «Dis-information» است؟",
+                        options: ["اطلاعات نادرست بدون قصد قبلی", "اطلاعات درستی که برای آسیب زدن استفاده می‌شوند", "اطلاعات غلط با هدف فریب و سودجویی", "شیوع بیش از حد اطلاعات"],
+                        correctIndex: 2,
+                        explanation: "دیس‌اینفورمیشن اطلاعاتی است که عمداً غلط ساخته شده است."
+                    }
+                ]
+            },
+            {
+                id: 2,
+                title: "پشت پرده پیام‌ها؛ چه کسی و چگونه؟",
+                description: "هدف درس: درک ساختار پیام‌های رسانه‌ای و آشنایی با تکنیک‌های اقناع.",
+                videoUrl: "https://www.aparat.com/video/video/embed/videohash/n54z842/vt/frame",
+                content: `
+                    <div class="space-y-8 animate-fade-in">
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4 flex items-center gap-2">
+                                ۱. اصل اول: رسانه «ساختگی» است
+                            </h3>
+                            <p>
+                                اولین چیزی که باید بدانیم این است که پیام‌های رسانه‌ای (فیلم، خبر، پست اینستاگرام، تبلیغات) مانند یک ساختمان ساخته می‌شوند. قطعاتی انتخاب می‌شوند و قطعاتی کنار گذاشته می‌شوند.
+                            </p>
+                            <div class="bg-white border border-slate-200 p-6 rounded-2xl shadow-sm flex flex-col md:flex-row gap-6 items-center my-6">
+                                <div class="flex-1">
+                                    <h4 class="font-bold text-health-700 mb-2">مثال واقعی: همبرگر تبلیغاتی</h4>
+                                    <p class="text-sm text-slate-800">در واقعیت تبلیغات، از مقوا برای لایه‌بندی، از رنگ روغن برای براق کردن نان و حتی از پنبه نسوز برای تولید دود استفاده می‌شود. آنچه می‌بینیم، واقعیت نیست؛ بلکه <strong>بازنمایی (Representation)</strong> واقعیت است.</p>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-6">۲. تکنیک‌های اقناع (چطور ما را راضی می‌کنند؟)</h3>
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div class="p-6 bg-blue-50 rounded-2xl border border-blue-100">
+                                    <strong class="text-blue-900 block mb-2">تکنیک طنز 😂</strong>
+                                    <p class="text-sm text-blue-950">وقتی می‌خندیم، گارد دفاعی مغز ما باز می‌شود و پیام را راحت‌تر می‌پذیریم.</p>
+                                </div>
+                                <div class="p-6 bg-red-50 rounded-2xl border border-red-100">
+                                    <strong class="text-red-900 block mb-2">تکنیک ترس ⚠️</strong>
+                                    <p class="text-sm text-red-950">«اگر این خمیردندان را نزنی، دندان‌هایت را از دست می‌دهی!» استفاده از ترس برای فروش محصول.</p>
+                                </div>
+                                <div class="p-6 bg-purple-50 rounded-2xl border border-purple-100">
+                                    <strong class="text-purple-900 block mb-2">تکنیک تداعی 🌟</strong>
+                                    <p class="text-sm text-purple-950">استفاده از یک سلبریتی محبوب کنار یک نوشابه. مغز ما محبوبیت آن شخص را به آن نوشابه ربط می‌دهد.</p>
+                                </div>
+                                <div class="p-6 bg-emerald-50 rounded-2xl border border-emerald-100">
+                                    <strong class="text-emerald-900 block mb-2">تکنیک گواهی گرفتن 💬</strong>
+                                    <p class="text-sm text-emerald-950">استفاده از افرادی شبیه مردم عادی که می‌گویند: «من هم از این استفاده کردم و عالی بود.»</p>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section class="bg-slate-100 p-8 rounded-3xl mt-8">
+                            <h3 class="text-xl font-bold text-slate-800 mb-6">۳. بازی‌های کلاسی و فعالیت‌ها</h3>
+                            <div class="space-y-6 text-sm">
+                                <div class="bg-white p-4 rounded-xl shadow-sm border-r-4 border-indigo-500">
+                                    <strong>بازی اول: «کارگردانِ فریبکار»</strong>
+                                    <p class="mt-2 text-slate-800 leading-6">یک وسیله کاملاً بی‌ارزش (مثل یک لنگه جوراب) انتخاب کنید. ماموریت شما نوشتن سناریویی ۳۰ ثانیه‌ای است تا این وسیله را به عنوان یک کالای لوکس به بقیه بفروشید.</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-xl shadow-sm border-r-4 border-pink-500">
+                                    <strong>بازی دوم: «صداگذاری متفاوت»</strong>
+                                    <p class="mt-2 text-slate-800 leading-6">یک ویدیو واحد را با دو موسیقی مختلف (ترسناک و خنده‌دار) تماشا کنید. درک می‌کنید که موسیقی چطور احساسات ما را مدیریت می‌کند.</p>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section class="bg-health-900 text-white p-8 rounded-3xl mt-8">
+                            <h3 class="text-xl font-bold mb-4 text-white">۵. پرسش‌های کلیدی جلسه</h3>
+                            <p class="mb-4 text-white">هر وقت پیامی را دیدید، این دو سوال را بپرسید:</p>
+                            <ul class="list-disc list-inside space-y-2 text-white">
+                                <li>چه کسی این پیام را با چه هدفی (پول، قدرت، آموزش) ساخته است؟</li>
+                                <li>از چه تکنیکی برای جلب توجه من استفاده کرده است؟</li>
+                            </ul>
+                        </section>
+                    </div>
+                `,
+                imageUrl: "https://images.unsplash.com/photo-1493612276216-ee3925520721?auto=format&fit=crop&q=80&w=1000",
+                visualAnalysisPrompt: "چه کسی این پیام را با چه هدفی (پول، قدرت، آموزش) ساخته است؟ از چه تکنیکی برای جلب توجه من استفاده کرده است؟",
+                factOrMyth: [
+                    {
+                        id: 1,
+                        statement: "رسانه دقیقاً خودِ واقعیت را به ما نشان می‌دهد.",
+                        isFact: false,
+                        explanation: "رسانه «بازنمایی» واقعیت است؛ یعنی قطعاتی انتخاب و قطعاتی حذف می‌شوند."
+                    }
+                ],
+                quiz: [
+                    {
+                        id: 1,
+                        text: "کدام تکنیک اقناع از 'سلبریتی‌ها' برای فروش محصول استفاده می‌کند؟",
+                        options: ["طنز", "ترس", "تداعی", "گواهی گرفتن"],
+                        correctIndex: 2,
+                        explanation: "تکنیک تداعی، محبوبیت سلبریتی را به محصول گره می‌زند."
+                    }
+                ]
+            },
+            {
+                id: 3,
+                title: "زبان رسانه و فنون اقناع",
+                description: "آشنایی با زبان رسانه، نشانه‌های صوتی و تصویری، و تکنیک‌های پیشرفته اقناع مخاطب.",
+                videoUrl: "https://www.aparat.com/video/video/embed/videohash/rDL39/vt/frame",
+                content: `
+                    <div class="space-y-8 animate-fade-in">
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4 flex items-center gap-2">مقدمه</h3>
+                            <p>رسانه‌ها زبان مخصوص به خود را دارند. همانطور که ما برای صحبت کردن از کلمات و قواعد دستوری استفاده می‌کنیم، رسانه‌ها نیز برای انتقال پیام از «کدها» و «قواعد» خاصی بهره می‌برند. درک این زبان به ما کمک می‌کند تا پیام‌های پنهان را رمزگشایی کنیم.</p>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">بخش اول: زبان رسانه (Media Language)</h3>
+                            <div class="grid md:grid-cols-2 gap-6 mt-6">
+                                <div class="bg-white border border-slate-200 p-6 rounded-2xl shadow-sm">
+                                    <strong class="text-health-700 block mb-3 text-lg border-b pb-2">نشانه‌های تصویری (Visual Codes)</strong>
+                                    <ul class="space-y-2 text-slate-600 text-sm">
+                                        <li class="flex items-start gap-2"><span class="text-health-500">•</span> <strong>زاویه دوربین:</strong> زاویه پایین قدرت را نشان می‌دهد، زاویه بالا ضعف را.</li>
+                                        <li class="flex items-start gap-2"><span class="text-health-500">•</span> <strong>رنگ‌بندی:</strong> رنگ‌های گرم (قرمز/نارنجی) هیجان و خطر، رنگ‌های سرد (آبی/سبز) آرامش و اعتماد.</li>
+                                        <li class="flex items-start gap-2"><span class="text-health-500">•</span> <strong>نورپردازی:</strong> نور زیاد برای صداقت و پاکی، سایه‌ها برای ابهام و ترس.</li>
+                                    </ul>
+                                </div>
+                                <div class="bg-white border border-slate-200 p-6 rounded-2xl shadow-sm">
+                                    <strong class="text-health-700 block mb-3 text-lg border-b pb-2">نشانه‌های صوتی (Audio Codes)</strong>
+                                    <ul class="space-y-2 text-slate-600 text-sm">
+                                        <li class="flex items-start gap-2"><span class="text-health-500">•</span> <strong>موسیقی متن:</strong> ایجاد فضای احساسی (غم، شادی، تنش) بدون کلام.</li>
+                                        <li class="flex items-start gap-2"><span class="text-health-500">•</span> <strong>جلوه‌های صوتی:</strong> صدای ضربان قلب، صدای ترمز، یا صدای سکوت برای تاکید.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-6">بخش دوم: فنون اقناع (Persuasion Techniques)</h3>
+                            <div class="grid md:grid-cols-3 gap-4">
+                                <div class="p-5 bg-purple-50 rounded-2xl border border-purple-100">
+                                    <strong class="text-purple-900 block mb-2">استفاده از افراد مشهور (Testimonial)</strong>
+                                    <p class="text-sm text-purple-800">تایید محصول یا پیام توسط یک چهره محبوب برای انتقال اعتبار.</p>
+                                </div>
+                                <div class="p-5 bg-blue-50 rounded-2xl border border-blue-100">
+                                    <strong class="text-blue-900 block mb-2">تداعی معانی (Association)</strong>
+                                    <p class="text-sm text-blue-800">پیوند دادن یک محصول با مفاهیم مثبت مثل زیبایی، ثروت یا خوشبختی.</p>
+                                </div>
+                                <div class="p-5 bg-red-50 rounded-2xl border border-red-100">
+                                    <strong class="text-red-900 block mb-2">ترس (Fear)</strong>
+                                    <p class="text-sm text-red-800">ایجاد نگرانی از عواقب عدم استفاده از محصول یا نادیده گرفتن پیام.</p>
+                                </div>
+                                <div class="p-5 bg-orange-50 rounded-2xl border border-orange-100">
+                                    <strong class="text-orange-900 block mb-2">طنز و شوخی</strong>
+                                    <p class="text-sm text-orange-800">ایجاد حس خوب و کاهش گارد دفاعی مخاطب در برابر پیام تبلیغاتی.</p>
+                                </div>
+                                <div class="p-5 bg-emerald-50 rounded-2xl border border-emerald-100 md:col-span-2">
+                                    <strong class="text-emerald-900 block mb-2">تکرار (Repetition)</strong>
+                                    <p class="text-sm text-emerald-800">تکرار یک پیام، نام یا تصویر برای حک شدن در حافظه بلندمدت مخاطب.</p>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">بخش سوم: معنای صریح و معنای ضمنی</h3>
+                            <div class="flex flex-col md:flex-row gap-6">
+                                <div class="flex-1 bg-slate-50 p-6 rounded-2xl border border-slate-200">
+                                    <strong class="text-slate-900 block mb-2 text-lg">معنای صریح (Denotation)</strong>
+                                    <p class="text-slate-600">آنچه دقیقاً می‌بینیم یا می‌شنویم. توصیف عینی و بدون تفسیر. <br><span class="text-xs opacity-70">(مثال: تصویر یک گل رز قرمز)</span></p>
+                                </div>
+                                <div class="flex-1 bg-slate-50 p-6 rounded-2xl border border-slate-200">
+                                    <strong class="text-slate-900 block mb-2 text-lg">معنای ضمنی (Connotation)</strong>
+                                    <p class="text-slate-600">مفاهیم، احساسات و ارزش‌هایی که آن تصویر تداعی می‌کند. <br><span class="text-xs opacity-70">(مثال: عشق، رمانتیک بودن، یا حتی خطر)</span></p>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section class="bg-white border-2 border-dashed border-health-300 p-6 rounded-2xl">
+                            <h3 class="text-xl font-bold text-health-800 mb-4">فعالیت کلاسی / تمرین</h3>
+                            <ul class="list-decimal list-inside space-y-3 text-slate-700">
+                                <li>یک تبلیغ تلویزیونی را انتخاب کنید و سه مورد از "نشانه‌های صوتی" آن را یادداشت کنید.</li>
+                                <li>در یک پوستر تبلیغاتی، معنای صریح و معنای ضمنی را تفکیک کنید.</li>
+                                <li>کدام یک از فنون اقناع در تبلیغات مواد غذایی بیشتر استفاده می‌شود؟ چرا؟</li>
+                            </ul>
+                        </section>
+
+                        <div class="bg-health-50 border-r-4 border-health-500 p-6 rounded-l-2xl my-6">
+                            <strong class="text-health-900 block mb-2 text-lg">خلاصه مدیریتی</strong>
+                            <p class="text-health-800 m-0">سواد رسانه‌ای یعنی توانایی رمزگشایی زبان رسانه. پیام‌ها اتفاقی نیستند؛ بلکه با استفاده دقیق از نور، صدا، زاویه و تکنیک‌های روانشناسی (مثل ترس یا طنز) مهندسی می‌شوند تا بر ناخودآگاه ما اثر بگذارند. درک تفاوت معنای صریح (ظاهر پیام) و معنای ضمنی (باطن پیام) کلید تفکر انتقادی است.</p>
+                        </div>
+                    </div>
+                `,
+                imageUrl: "https://images.unsplash.com/photo-1542204165-65bf26472b9b?auto=format&fit=crop&q=80&w=1000",
+                visualAnalysisPrompt: "در این تصویر چه تکنیک‌های بصری (نور، رنگ، زاویه) برای جلب توجه شما استفاده شده است؟",
+                factOrMyth: [
+                    {
+                        id: 1,
+                        statement: "زاویه دوربین از پایین (Low Angle) سوژه را ضعیف و ناتوان نشان می‌دهد.",
+                        isFact: false,
+                        explanation: "خیر، زاویه دوربین از پایین باعث می‌شود سوژه بزرگ‌تر و قدرتمندتر به نظر برسد."
+                    },
+                    {
+                        id: 2,
+                        statement: "رنگ‌های گرم مثل قرمز و نارنجی معمولاً حس هیجان یا خطر را منتقل می‌کنند.",
+                        isFact: true,
+                        explanation: "بله، رنگ‌های گرم ضربان قلب را بالا می‌برند و برای جلب توجه سریع استفاده می‌شوند."
+                    },
+                    {
+                        id: 3,
+                        statement: "معنای ضمنی (Connotation) همان چیزی است که دقیقاً در تصویر می‌بینیم.",
+                        isFact: false,
+                        explanation: "خیر، معنای ضمنی شامل احساسات و مفاهیمی است که تصویر تداعی می‌کند، نه ظاهر فیزیکی آن."
+                    }
+                ],
+                quiz: [
+                    {
+                        text: "کدام تکنیک اقناع از افراد مشهور برای تایید محصول استفاده می‌کند؟",
+                        options: ["تداعی معانی", "تکرار", "گواهی دادن (Testimonial)", "ترس"],
+                        correctIndex: 2,
+                        explanation: "تکنیک گواهی دادن (Testimonial) از افراد مشهور یا متخصص برای تایید محصول استفاده می‌کند."
+                    },
+                    {
+                        text: "اگر در یک تبلیغ، محصولی را کنار یک خانواده شاد نشان دهند، از چه تکنیکی استفاده شده است؟",
+                        options: ["تداعی معانی (Association)", "طنز", "ترس", "بزرگنمایی"],
+                        correctIndex: 0,
+                        explanation: "تکنیک تداعی معانی، احساسات مثبت (مثل شادی خانواده) را به محصول گره می‌زند."
+                    },
+                    {
+                        text: "معنای صریح (Denotation) تصویر «یک کبوتر سفید» چیست؟",
+                        options: ["صلح و دوستی", "یک پرنده با پرهای سفید", "آزادی", "خبر خوش"],
+                        correctIndex: 1,
+                        explanation: "معنای صریح همان چیزی است که به صورت فیزیکی و ظاهری می‌بینیم (یک پرنده سفید)."
+                    }
+                ]
+            },
+            {
+                id: 4,
+                title: "بازنمایی و غولِ کلیشه‌ها",
+                description: "بررسی مفهوم بازنمایی رسانه‌ای، کلیشه‌سازی و تأثیر آن بر باورهای عمومی و خودپنداره.",
+                content: `
+                    <div class="space-y-8 animate-fade-in">
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4 flex items-center gap-2">مقدمه</h3>
+                            <p>رسانه‌ها مانند یک «آینه» نیستند که واقعیت را دقیقاً همانطور که هست نشان دهند؛ بلکه بیشتر شبیه یک «منشور» یا «فیلتر» عمل می‌کنند. آنها بخشی از واقعیت را انتخاب، بخشی را حذف و بخشی را بزرگنمایی می‌کنند. به این فرآیند بازنمایی (Representation) می‌گویند.</p>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">بخش اول: مفهوم بازنمایی (Representation)</h3>
+                            <p>بازنمایی یعنی رسانه «نسخه‌ای از واقعیت» را به ما نشان می‌دهد، نه خودِ واقعیت را.</p>
+                            <div class="bg-white border border-slate-200 p-6 rounded-2xl shadow-sm mt-4">
+                                <strong class="text-health-700 block mb-2">مثال:</strong>
+                                <p class="text-slate-600 text-sm">تصویری که یک سریال تلویزیونی از زندگی دانشجویی نشان می‌دهد، با زندگی واقعی یک دانشجو تفاوت‌های زیادی دارد. رسانه انتخاب می‌کند که کدام جنبه‌ها (مثلاً عاشقانه‌های دانشجویی) را نشان دهد و کدام را (مثلاً شب‌بیداری برای امتحان) حذف کند.</p>
+                            </div>
+                            <div class="bg-yellow-50 border-r-4 border-yellow-400 p-4 rounded-r-lg mt-4">
+                                <p class="text-yellow-800 text-sm font-bold">نکته کلیدی: ما نباید بازنمایی رسانه‌ای را با حقیقت اشتباه بگیریم.</p>
+                            </div>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">بخش دوم: کلیشه‌سازی (Stereotyping)</h3>
+                            <p>یکی از ابزارهای اصلی بازنمایی، «کلیشه‌سازی» است. کلیشه یعنی نسبت دادن مجموعه‌ای از صفات ثابت، ساده‌انگاشته و اغلب اغراق‌آمیز به یک گروه از مردم.</p>
+                            
+                            <div class="grid md:grid-cols-2 gap-6 mt-6">
+                                <div class="bg-blue-50 p-5 rounded-2xl border border-blue-100">
+                                    <strong class="text-blue-900 block mb-3 border-b border-blue-200 pb-2">چرا رسانه‌ها از کلیشه استفاده می‌کنند؟</strong>
+                                    <ul class="space-y-2 text-sm text-blue-800">
+                                        <li><strong>سرعت در انتقال پیام:</strong> برای اینکه مخاطب سریعاً شخصیت را بشناسد (مثلاً نشان دادن یک فرد با عینک ته استکانی و کتاب برای معرفی یک آدم درسخوان).</li>
+                                        <li><strong>کاهش هزینه‌های فکری:</strong> ذهن انسان دوست دارد دسته‌بندی کند تا کمتر انرژی مصرف کند.</li>
+                                    </ul>
+                                </div>
+                                <div class="bg-purple-50 p-5 rounded-2xl border border-purple-100">
+                                    <strong class="text-purple-900 block mb-3 border-b border-purple-200 pb-2">نمونه‌های رایج کلیشه‌سازی</strong>
+                                    <ul class="space-y-2 text-sm text-purple-800">
+                                        <li><strong>نوجوانان:</strong> در رسانه‌ها اغلب یا "نابغه کامپیوتر" هستند یا "شورشی و بی‌ادب".</li>
+                                        <li><strong>سالمندان:</strong> غالباً ناتوان، فراموشکار یا فقط در حال پند دادن تصویر می‌شوند.</li>
+                                        <li><strong>ملیت‌ها:</strong> مثلاً تصویر کلیشه‌ای که هالیوود از خاورمیانه‌ای‌ها (ثروتمندان نفتی یا تروریست‌ها) ارائه می‌دهد.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">بخش سوم: پیامدهای بازنمایی غلط</h3>
+                            <p>وقتی رسانه‌ها به طور مداوم یک گروه را به شکلی خاص نشان می‌دهند، دو اتفاق می‌افتد:</p>
+                            <div class="flex flex-col md:flex-row gap-4 mt-4">
+                                <div class="flex-1 bg-red-50 p-4 rounded-xl border border-red-100">
+                                    <strong class="text-red-900 block mb-1">باور عمومی</strong>
+                                    <p class="text-red-800 text-sm">مردم واقعاً باور می‌کنند که آن گروه همگی همانگونه هستند.</p>
+                                </div>
+                                <div class="flex-1 bg-orange-50 p-4 rounded-xl border border-orange-100">
+                                    <strong class="text-orange-900 block mb-1">خودپنداره</strong>
+                                    <p class="text-orange-800 text-sm">افراد آن گروه (مثلاً نوجوانان) سعی می‌کنند شبیه آن تصویر رسانه‌ای رفتار کنند تا پذیرفته شوند.</p>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">بخش چهارم: مخاطب فعال در برابر بازنمایی</h3>
+                            <p>یک مخاطب باسواد رسانه‌ای در مواجهه با هر پیام، این سوالات را از خود می‌پرسد:</p>
+                            <ul class="list-disc list-inside space-y-2 text-slate-700 mt-2 bg-slate-50 p-6 rounded-2xl">
+                                <li>چه کسی در این پیام غایب است؟</li>
+                                <li>این تصویر چقدر با تجربه واقعی من تفاوت دارد؟</li>
+                                <li>این بازنمایی به نفع چه کسی و به ضرر چه کسی است؟</li>
+                            </ul>
+                        </section>
+
+                        <section class="bg-white border-2 border-dashed border-health-300 p-6 rounded-2xl">
+                            <h3 class="text-xl font-bold text-health-800 mb-4">فعالیت عملی / تحلیل موردی</h3>
+                            <p class="mb-3 text-slate-700">یک فیلم سینمایی یا انیمیشن محبوب را در نظر بگیرید:</p>
+                            <ul class="list-decimal list-inside space-y-3 text-slate-600 text-sm">
+                                <li>شخصیت منفی داستان چه ویژگی‌های ظاهری یا ملیتی دارد؟ آیا این یک کلیشه است؟</li>
+                                <li>اگر جای شخصیت اصلی و فرعی را عوض می‌کردیم، داستان چه تغییری می‌کرد؟</li>
+                                <li>چه لایه‌هایی از زندگی واقعی آن شخصیت در فیلم سانسور شده است؟</li>
+                            </ul>
+                        </section>
+
+                        <div class="bg-health-50 border-r-4 border-health-500 p-6 rounded-l-2xl my-6">
+                            <strong class="text-health-900 block mb-2 text-lg">خلاصه جلسه</strong>
+                            <p class="text-health-800 m-0">در این جلسه یاد گرفتیم که رسانه‌ها معماران دنیای ذهنی ما هستند. آنها با "بازنمایی" به ما می‌گویند چه کسی خوب، چه کسی بد و چه چیزی ارزشمند است. شناخت فنون کلیشه‌سازی به ما کمک می‌کند تا اسیر قضاوت‌های نادرست نشویم.</p>
+                        </div>
+                    </div>
+                `,
+                imageUrl: "https://images.unsplash.com/photo-1533561052604-c3beb6d55760?auto=format&fit=crop&q=80&w=1000",
+                visualAnalysisPrompt: "در این تصویر چه کلیشه‌هایی را مشاهده می‌کنید؟ آیا این تصویر واقعیت را نشان می‌دهد یا بازنمایی است؟",
+                factOrMyth: [
+                    {
+                        id: 1,
+                        statement: "رسانه‌ها دقیقاً مثل آینه عمل می‌کنند و واقعیت را بدون تغییر نشان می‌دهند.",
+                        isFact: false,
+                        explanation: "خیر، رسانه‌ها واقعیت را بازنمایی (Representation) می‌کنند، یعنی بخشی را انتخاب و بخشی را حذف می‌کنند."
+                    },
+                    {
+                        id: 2,
+                        statement: "کلیشه‌ها باعث می‌شوند ما در مورد گروه‌هایی از مردم سریع‌تر (اما شاید غلط) قضاوت کنیم.",
+                        isFact: true,
+                        explanation: "بله، کلیشه‌ها میان‌برهای ذهنی هستند که صفات ساده‌انگاشته‌ای را به یک گروه نسبت می‌دهند."
+                    },
+                    {
+                        id: 3,
+                        statement: "بازنمایی غلط می‌تواند بر خودپنداره افراد آن گروه تأثیر منفی بگذارد.",
+                        isFact: true,
+                        explanation: "بله، اگر گروهی مدام به شکل منفی نشان داده شوند، ممکن است خودشان هم آن تصویر را باور کنند."
+                    }
+                ],
+                quiz: [
+                    {
+                        text: "کدام گزینه تعریف دقیق‌تری از «بازنمایی» است؟",
+                        options: ["انعکاس کامل واقعیت", "دروغ محض", "ارائه نسخه‌ای گزینش‌شده از واقعیت", "سانسور کامل واقعیت"],
+                        correctIndex: 2,
+                        explanation: "بازنمایی یعنی انتخاب بخشی از واقعیت و برجسته کردن آن، نه انعکاس کامل آن."
+                    },
+                    {
+                        text: "چرا رسانه‌ها از کلیشه‌سازی استفاده می‌کنند؟",
+                        options: ["برای آموزش دقیق", "برای صرفه‌جویی در زمان و انرژی ذهنی مخاطب", "برای پیچیده کردن داستان", "برای افزایش هزینه‌ها"],
+                        correctIndex: 1,
+                        explanation: "کلیشه‌ها میان‌برهای ذهنی هستند که به رسانه کمک می‌کنند پیام را سریع‌تر و با جزئیات کمتر منتقل کنند."
+                    },
+                    {
+                        text: "کدام سوال مربوط به «مخاطب فعال» در برابر بازنمایی است؟",
+                        options: ["این فیلم کی تمام می‌شود؟", "چه کسی در این پیام غایب است؟", "بازیگر نقش اول کیست؟", "بودجه فیلم چقدر است؟"],
+                        correctIndex: 1,
+                        explanation: "مخاطب فعال همیشه می‌پرسد چه کسانی یا چه دیدگاه‌هایی در این پیام نادیده گرفته شده‌اند."
+                    }
+                ]
+            },
+            {
+                id: 5,
+                title: "رژیم مصرف رسانه‌ای و مدیریت توجه",
+                description: "آشنایی با مفهوم رژیم مصرف رسانه‌ای، اقتصاد توجه و راهکارهای عملی برای مدیریت هوشمندانه استفاده از رسانه‌ها.",
+                content: `
+                    <div class="space-y-8 animate-fade-in">
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4 flex items-center gap-2">مقدمه: شما همان چیزی هستید که می‌خوانید!</h3>
+                            <p>همانطور که بدن ما برای سلامتی به یک رژیم غذایی متوازن (پروتئین، ویتامین و...) نیاز دارد و مصرف بیش از حد "فست‌فود" باعث بیماری می‌شود، ذهن ما نیز به یک رژیم مصرف رسانه‌ای نیاز دارد. در این جلسه یاد می‌گیریم که چگونه آگاهانه انتخاب کنیم چه پیامی را، چه زمانی و به چه مقداری مصرف کنیم.</p>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">بخش اول: مفهوم رژیم مصرف رسانه‌ای (Media Diet)</h3>
+                            <p>رژیم مصرف یعنی مدیریت هوشمندانه ورود اطلاعات به ذهن. این رژیم بر سه اصل استوار است:</p>
+                            <div class="grid md:grid-cols-3 gap-4 mt-4">
+                                <div class="bg-white border border-slate-200 p-5 rounded-2xl shadow-sm">
+                                    <strong class="text-health-700 block mb-2 text-lg">کمیت (چقدر؟)</strong>
+                                    <p class="text-slate-600 text-sm">محدود کردن زمان استفاده از رسانه (جلوگیری از اعتیاد رسانه‌ای).</p>
+                                </div>
+                                <div class="bg-white border border-slate-200 p-5 rounded-2xl shadow-sm">
+                                    <strong class="text-health-700 block mb-2 text-lg">کیفیت (چه چیزی؟)</strong>
+                                    <p class="text-slate-600 text-sm">انتخاب محتوای مفید و ارتقادهنده به جای محتوای زرد و بی‌ارزش.</p>
+                                </div>
+                                <div class="bg-white border border-slate-200 p-5 rounded-2xl shadow-sm">
+                                    <strong class="text-health-700 block mb-2 text-lg">اولویت (چه زمانی؟)</strong>
+                                    <p class="text-slate-600 text-sm">یادگیری اینکه چه زمانی باید گوشی را کنار گذاشت (مثلاً هنگام مطالعه یا در جمع خانواده).</p>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">بخش دوم: اقتصاد توجه (Attention Economy)</h3>
+                            <p>چرا جدا شدن از اینستاگرام یا بازی‌های آنلاین سخت است؟ چون امروزه بزرگترین سرمایه، پول نیست؛ بلکه "توجه" شماست.</p>
+                            <p>رسانه‌ها با استفاده از الگوریتم‌ها، اعلان‌ها (Notifications) و "اسکرول بی‌‌پایان"، سعی می‌کنند شما را بیشتر در محیط خود نگه دارند تا تبلیغات بیشتری به شما نشان دهند.</p>
+                            <div class="bg-purple-50 border-r-4 border-purple-500 p-4 rounded-r-lg mt-4">
+                                <strong class="text-purple-900 block mb-1">نکته علمی:</strong>
+                                <p class="text-purple-800 text-sm m-0">وقتی لایک می‌گیرید یا پیام جدیدی می‌بینید، در مغز هورمون دوپامین ترشح می‌شود که حس لذت کوتاه‌مدتی ایجاد کرده و باعث وابستگی می‌شود.</p>
+                            </div>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">بخش سوم: آسیب‌های پرخوری رسانه‌ای</h3>
+                            <p>مصرف بی‌رویه رسانه منجر به بروز پدیده‌های زیر می‌شود:</p>
+                            <div class="space-y-4 mt-4">
+                                <div class="bg-red-50 p-4 rounded-xl border border-red-100 flex gap-4 items-start">
+                                    <div class="bg-red-100 p-2 rounded-lg text-red-600 shrink-0">
+                                        <i data-lucide="alert-triangle" class="w-6 h-6"></i>
+                                    </div>
+                                    <div>
+                                        <strong class="text-red-900 block mb-1">اضافه بار اطلاعاتی (Information Overload)</strong>
+                                        <p class="text-red-800 text-sm">وقتی آنقدر اطلاعات وارد ذهن می‌شود که قدرت تحلیل و تصمیم‌گیری از دست می‌رود.</p>
+                                    </div>
+                                </div>
+                                <div class="bg-orange-50 p-4 rounded-xl border border-orange-100 flex gap-4 items-start">
+                                    <div class="bg-orange-100 p-2 rounded-lg text-orange-600 shrink-0">
+                                        <i data-lucide="frown" class="w-6 h-6"></i>
+                                    </div>
+                                    <div>
+                                        <strong class="text-orange-900 block mb-1">سندرم فومو (FOMO)</strong>
+                                        <p class="text-orange-800 text-sm">یا «ترس از دست دادن»؛ حسی که فرد فکر می‌کند اگر آنلاین نباشد، از اخبار یا اتفاقات مهم عقب می‌ماند.</p>
+                                    </div>
+                                </div>
+                                <div class="bg-yellow-50 p-4 rounded-xl border border-yellow-100 flex gap-4 items-start">
+                                    <div class="bg-yellow-100 p-2 rounded-lg text-yellow-600 shrink-0">
+                                        <i data-lucide="zap-off" class="w-6 h-6"></i>
+                                    </div>
+                                    <div>
+                                        <strong class="text-yellow-900 block mb-1">سطحی‌نگری</strong>
+                                        <p class="text-yellow-800 text-sm">عادت کردن به متن‌های کوتاه و ویدیوهای سریع، قدرت تمرکز بر کتاب‌ها و مطالب عمیق را از ما می‌گیرد.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">بخش چهارم: راهکارهای عملی برای مدیریت مصرف</h3>
+                            <p>برای داشتن یک "سفره رسانه‌ای" سالم، این گام‌ها را بردارید:</p>
+                            <div class="grid md:grid-cols-2 gap-4 mt-4">
+                                <div class="bg-emerald-50 p-4 rounded-xl border border-emerald-100">
+                                    <strong class="text-emerald-900 block mb-2">۱. سم‌زدایی دیجیتال (Digital Detox)</strong>
+                                    <p class="text-emerald-800 text-sm">در طول شبانه‌روز یا هفته، ساعاتی را کاملاً دور از تکنولوژی بگذرانید.</p>
+                                </div>
+                                <div class="bg-emerald-50 p-4 rounded-xl border border-emerald-100">
+                                    <strong class="text-emerald-900 block mb-2">۲. خاموش کردن اعلان‌های غیرضروری</strong>
+                                    <p class="text-emerald-800 text-sm">اجازه ندهید گوشی برای شما تصمیم بگیرد که چه زمانی به آن نگاه کنید.</p>
+                                </div>
+                                <div class="bg-emerald-50 p-4 rounded-xl border border-emerald-100">
+                                    <strong class="text-emerald-900 block mb-2">۳. قانون ۲۰-۲۰-۲۰</strong>
+                                    <p class="text-emerald-800 text-sm">برای سلامت چشم، هر ۲۰ دقیقه، به مدت ۲۰ ثانیه به فاصله‌ای در ۲۰ فوتی (حدود ۶ متری) نگاه کنید.</p>
+                                </div>
+                                <div class="bg-emerald-50 p-4 rounded-xl border border-emerald-100">
+                                    <strong class="text-emerald-900 block mb-2">۴. تفکر قبل از کلیک</strong>
+                                    <p class="text-emerald-800 text-sm">از خود بپرسید: «آیا من واقعاً به این محتوا نیاز دارم یا فقط از روی بیکاری به آن نگاه می‌کنم؟»</p>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section class="bg-white border-2 border-dashed border-health-300 p-6 rounded-2xl">
+                            <h3 class="text-xl font-bold text-health-800 mb-4">فعالیت عملی: آنالیز ۲۴ ساعته</h3>
+                            <p class="mb-3 text-slate-700">یک جدول تهیه کنید و برای یک روز کامل، تمام فعالیت‌های رسانه‌ای خود را یادداشت کنید:</p>
+                            <ul class="list-disc list-inside space-y-2 text-slate-600 text-sm">
+                                <li>چند ساعت در شبکه‌های اجتماعی بودید؟</li>
+                                <li>چه مقدار از این محتوا جنبه آموزشی یا مفید داشت؟</li>
+                                <li>در پایان روز، چه احساسی داشتید؟ (خستگی؟ شادی؟ اضطراب؟)</li>
+                            </ul>
+                        </section>
+
+                        <div class="bg-health-50 border-r-4 border-health-500 p-6 rounded-l-2xl my-6">
+                            <strong class="text-health-900 block mb-2 text-lg">خلاصه جلسه</strong>
+                            <p class="text-health-800 m-0">سواد رسانه‌ای فقط شناختِ پیام نیست، بلکه مهارتِ کنترلِ پیام است. مدیریت رژیم مصرف به ما کمک می‌کند تا به جای اینکه "ابزاری در دست رسانه" باشیم، رسانه را به "ابزاری برای رشد خود" تبدیل کنیم.</p>
+                        </div>
+                    </div>
+                `,
+                imageUrl: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=1000",
+                visualAnalysisPrompt: "با توجه به تصویر، فکر می‌کنید این فرد دچار کدام یک از آسیب‌های پرخوری رسانه‌ای شده است؟",
+                factOrMyth: [
+                    {
+                        id: 1,
+                        statement: "رژیم مصرف رسانه‌ای فقط به معنی کم کردن زمان استفاده از گوشی است.",
+                        isFact: false,
+                        explanation: "خیر، رژیم مصرف شامل کیفیت محتوا (چه چیزی؟) و زمان‌بندی (چه زمانی؟) هم می‌شود."
+                    },
+                    {
+                        id: 2,
+                        statement: "دریافت لایک و کامنت باعث ترشح دوپامین در مغز می‌شود.",
+                        isFact: true,
+                        explanation: "بله، این مکانیسم پاداش‌دهی مغز است که باعث اعتیاد به شبکه‌های اجتماعی می‌شود."
+                    },
+                    {
+                        id: 3,
+                        statement: "سندرم فومو (FOMO) یعنی ترس از دست دادن اخبار و اتفاقات آنلاین.",
+                        isFact: true,
+                        explanation: "بله، این اضطراب باعث می‌شود فرد مدام گوشی خود را چک کند."
+                    }
+                ],
+                quiz: [
+                    {
+                        text: "کدام مورد جزو اصول رژیم مصرف رسانه‌ای نیست؟",
+                        options: ["کمیت (چقدر؟)", "کیفیت (چه چیزی؟)", "قیمت (چقدر می‌ارزد؟)", "اولویت (چه زمانی؟)"],
+                        correctIndex: 2,
+                        explanation: "رژیم مصرف رسانه‌ای شامل کمیت، کیفیت و زمان‌بندی (اولویت) است، نه قیمت."
+                    },
+                    {
+                        text: "اقتصاد توجه (Attention Economy) به چه معناست؟",
+                        options: ["فروش اطلاعات به قیمت ارزان", "رقابت رسانه‌ها برای جلب توجه و زمان شما", "پرداخت پول برای دیدن تبلیغات", "صرفه‌جویی در مصرف اینترنت"],
+                        correctIndex: 1,
+                        explanation: "در اقتصاد توجه، زمان و توجه شما ارزشمندترین کالایی است که رسانه‌ها برای آن رقابت می‌کنند."
+                    },
+                    {
+                        text: "قانون ۲۰-۲۰-۲۰ برای پیشگیری از چه مشکلی توصیه می‌شود؟",
+                        options: ["اعتیاد به بازی", "خستگی چشم و فشار بینایی", "کمردرد", "اضطراب فومو"],
+                        correctIndex: 1,
+                        explanation: "این قانون برای استراحت دادن به چشم‌ها در هنگام استفاده طولانی از صفحات نمایش است."
+                    }
+                ]
+            },
+            {
+                id: 6,
+                title: "حقیقت یا فریب؟ (اعتبارسنجی و اخبار جعلی)",
+                description: "بررسی پدیده اخبار جعلی، دلایل ساخت آن‌ها و آموزش ۵ گام طلایی برای اعتبارسنجی و مقابله با اطلاعات نادرست.",
+                content: `
+                    <div class="space-y-8 animate-fade-in">
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4 flex items-center gap-2">مقدمه</h3>
+                            <p>در دنیای امروز، ما با پدیده‌ای به نام «انفجار اطلاعات» روبرو هستیم. اما مشکل اینجاست که همه این اطلاعات لزوماً «درست» نیستند. اخبار جعلی (Fake News) مانند ویروسی هستند که با استفاده از احساسات ما، به سرعت در شبکه‌های اجتماعی پخش می‌شوند. در این جلسه یاد می‌گیریم که چگونه فریب نخوریم.</p>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">بخش اول: اخبار جعلی (Fake News) چیست؟</h3>
+                            <p>اخبار جعلی صرفاً یک «دروغ ساده» نیستند؛ آنها اطلاعاتی هستند که عمداً برای گمراه کردن، تخریب شخصیت‌ها، یا کسب درآمد (از طریق کلیک) ساخته می‌شوند.</p>
+                            
+                            <div class="grid md:grid-cols-2 gap-4 mt-4">
+                                <div class="bg-white border border-slate-200 p-4 rounded-xl shadow-sm">
+                                    <strong class="text-health-700 block mb-2">تیترهای فریبنده (Clickbait)</strong>
+                                    <p class="text-slate-600 text-sm">تیترهایی که با متن خبر همخوانی ندارند و فقط برای وسوسه کردن شما به کلیک طراحی شده‌اند.</p>
+                                </div>
+                                <div class="bg-white border border-slate-200 p-4 rounded-xl shadow-sm">
+                                    <strong class="text-health-700 block mb-2">محتوای دستکاری شده</strong>
+                                    <p class="text-slate-600 text-sm">عکس‌ها یا ویدیوهایی که با فتوشاپ یا هوش مصنوعی (Deepfake) تغییر یافته‌اند.</p>
+                                </div>
+                                <div class="bg-white border border-slate-200 p-4 rounded-xl shadow-sm">
+                                    <strong class="text-health-700 block mb-2">زمینه نادرست</strong>
+                                    <p class="text-slate-600 text-sm">استفاده از یک عکس واقعی مربوط به ۵ سال پیش برای یک اتفاق در زمان حال!</p>
+                                </div>
+                                <div class="bg-white border border-slate-200 p-4 rounded-xl shadow-sm">
+                                    <strong class="text-health-700 block mb-2">شایعات شبکه‌های اجتماعی</strong>
+                                    <p class="text-slate-600 text-sm">پیام‌هایی که با جملاتی مثل «همین الآن به دستم رسید» یا «فوری» شروع می‌شوند اما منبع رسمی ندارند.</p>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">بخش دوم: چرا اخبار جعلی ساخته می‌شوند؟</h3>
+                            <ul class="space-y-3">
+                                <li class="flex items-start gap-3 bg-slate-50 p-3 rounded-lg">
+                                    <span class="bg-red-100 text-red-600 p-1 rounded shrink-0"><i data-lucide="flag" class="w-5 h-5"></i></span>
+                                    <div>
+                                        <strong class="text-slate-900 block">اهداف سیاسی</strong>
+                                        <span class="text-slate-600 text-sm">برای تخریب چهره یک رقیب یا تغییر افکار عمومی در زمان انتخابات.</span>
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-3 bg-slate-50 p-3 rounded-lg">
+                                    <span class="bg-green-100 text-green-600 p-1 rounded shrink-0"><i data-lucide="dollar-sign" class="w-5 h-5"></i></span>
+                                    <div>
+                                        <strong class="text-slate-900 block">اهداف اقتصادی</strong>
+                                        <span class="text-slate-600 text-sm">هرچه خبر جنجالی‌تر باشد، بازدید بیشتر و در نتیجه درآمد تبلیغاتی بیشتری نصیب سایت سازنده می‌شود.</span>
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-3 bg-slate-50 p-3 rounded-lg">
+                                    <span class="bg-orange-100 text-orange-600 p-1 rounded shrink-0"><i data-lucide="skull" class="w-5 h-5"></i></span>
+                                    <div>
+                                        <strong class="text-slate-900 block">جنگ روانی</strong>
+                                        <span class="text-slate-600 text-sm">ایجاد ترس، ناامیدی یا خشم در جامعه.</span>
+                                    </div>
+                                </li>
+                            </ul>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">بخش سوم: پنج گام طلایی برای اعتبارسنجی (Fact-Checking)</h3>
+                            <p class="mb-4">هر زمان که با یک خبر جنجالی روبرو شدید، قبل از «اشتراک‌گذاری» (Share)، این ۵ سوال را بپرسید:</p>
+                            <div class="space-y-2">
+                                <div class="flex items-center gap-3 p-3 bg-emerald-50 rounded-lg border border-emerald-100 text-emerald-900">
+                                    <span class="font-bold bg-emerald-200 w-6 h-6 flex items-center justify-center rounded-full text-sm">1</span>
+                                    <span>منبع اصلی کجاست؟ آیا خبر از یک خبرگزاری معتبر است یا یک کانال تلگرامی بی‌نام و نشان؟</span>
+                                </div>
+                                <div class="flex items-center gap-3 p-3 bg-emerald-50 rounded-lg border border-emerald-100 text-emerald-900">
+                                    <span class="font-bold bg-emerald-200 w-6 h-6 flex items-center justify-center rounded-full text-sm">2</span>
+                                    <span>آیا رسانه‌های دیگر هم آن را پوشش داده‌اند؟ اگر خبری خیلی مهم است اما فقط در یک جای عجیب دیده می‌شود، احتمالاً جعلی است.</span>
+                                </div>
+                                <div class="flex items-center gap-3 p-3 bg-emerald-50 rounded-lg border border-emerald-100 text-emerald-900">
+                                    <span class="font-bold bg-emerald-200 w-6 h-6 flex items-center justify-center rounded-full text-sm">3</span>
+                                    <span>تاریخ انتشار خبر چه زمانی است؟ خیلی وقت‌ها اخبار قدیمی به عنوان خبرِ داغِ روز بازنشر می‌شوند.</span>
+                                </div>
+                                <div class="flex items-center gap-3 p-3 bg-emerald-50 rounded-lg border border-emerald-100 text-emerald-900">
+                                    <span class="font-bold bg-emerald-200 w-6 h-6 flex items-center justify-center rounded-full text-sm">4</span>
+                                    <span>نویسنده یا منبع چه سودی می‌برد؟ آیا این خبر می‌خواهد شما را به شدت خشمگین یا خوشحال کند؟ اخبار جعلی روی احساسات سوار می‌شوند.</span>
+                                </div>
+                                <div class="flex items-center gap-3 p-3 bg-emerald-50 rounded-lg border border-emerald-100 text-emerald-900">
+                                    <span class="font-bold bg-emerald-200 w-6 h-6 flex items-center justify-center rounded-full text-sm">5</span>
+                                    <span>آیا عکس یا ویدیو واقعی است؟ با استفاده از ابزارهایی مثل "Google Reverse Image Search" می‌توان فهمید یک عکس اولین بار کی و کجا منتشر شده است.</span>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">بخش چهارم: اتاق پژواک (Echo Chamber)</h3>
+                            <p>یکی از خطرات فضای مجازی این است که الگوریتم‌ها فقط مطالبی را به ما نشان می‌دهند که دوست داریم و با عقاید ما جور درمی‌آیند. این باعث می‌شود ما در یک «اتاق پژواک» قرار بگیریم و فکر کنیم حقیقت فقط همان چیزی است که ما می‌بینیم.</p>
+                            <div class="bg-yellow-50 border-l-4 border-yellow-400 p-4 rounded-r-lg mt-4">
+                                <p class="text-yellow-800 text-sm font-bold m-0">نکته: یک مخاطب باسواد رسانه‌ای، گاهی عمداً نظرات مخالف را هم می‌خواند تا دچار تعصب نشود.</p>
+                            </div>
+                        </section>
+
+                        <section class="bg-white border-2 border-dashed border-health-300 p-6 rounded-2xl">
+                            <h3 class="text-xl font-bold text-health-800 mb-4">فعالیت عملی: کارآگاه شوید!</h3>
+                            <p class="mb-3 text-slate-700">یک پیام یا خبری را که اخیراً در گروه‌های خانوادگی یا دوستانه منتشر شده و به نظر مشکوک می‌آید انتخاب کنید.</p>
+                            <ul class="list-decimal list-inside space-y-2 text-slate-600 text-sm">
+                                <li>نام خبرگزاری یا منبع را جستجو کنید.</li>
+                                <li>ببینید آیا سایت‌های معتبرِ "شایعه‌زدایی" درباره آن مطلبی نوشته‌اند؟</li>
+                                <li>نتیجه تحقیق خود را در یک پاراگراف بنویسید.</li>
+                            </ul>
+                        </section>
+
+                        <div class="bg-health-50 border-r-4 border-health-500 p-6 rounded-l-2xl my-6">
+                            <strong class="text-health-900 block mb-2 text-lg">خلاصه جلسه</strong>
+                            <p class="text-health-800 m-0">به یاد داشته باشید: «توقف و تامل» بزرگترین دشمن اخبار جعلی است. قبل از اینکه دکمه "ارسال" را لمس کنید، از خود بپرسید: «آیا از صحت این مطلب اطمینان دارم؟» با اشتراک‌گذاریِ آگاهانه، زنجیره دروغ را قطع کنید.</p>
+                        </div>
+                    </div>
+                `,
+                imageUrl: "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&q=80&w=1000",
+                visualAnalysisPrompt: "آیا می‌توانید تشخیص دهید کدام بخش از این تصویر دستکاری شده است؟ چه نشانه‌هایی برای تشخیص جعلی بودن آن وجود دارد؟",
+                factOrMyth: [
+                    {
+                        id: 1,
+                        statement: "اخبار جعلی (Fake News) همیشه کاملاً دروغ هستند.",
+                        isFact: false,
+                        explanation: "خیر، گاهی ترکیبی از راست و دروغ (پاره‌حقیقت) هستند یا در زمینه نادرست استفاده می‌شوند."
+                    },
+                    {
+                        id: 2,
+                        statement: "تیترهای فریبنده (Clickbait) معمولاً برای جذب کلیک و درآمد تبلیغاتی طراحی می‌شوند.",
+                        isFact: true,
+                        explanation: "بله، هدف اصلی آنها کنجکاو کردن مخاطب برای باز کردن لینک است."
+                    },
+                    {
+                        id: 3,
+                        statement: "اتاق پژواک باعث می‌شود ما با نظرات مخالف خود بیشتر آشنا شویم.",
+                        isFact: false,
+                        explanation: "خیر، اتاق پژواک باعث می‌شود فقط نظرات همسو با خودمان را ببینیم و تعصبمان بیشتر شود."
+                    }
+                ],
+                quiz: [
+                    {
+                        text: "کدام یک از موارد زیر راهکار مناسبی برای تشخیص خبر جعلی است؟",
+                        options: ["توجه به تعداد لایک‌ها", "بررسی منبع خبر و تاریخ انتشار", "ارسال سریع برای دوستان", "اعتماد به تیتر خبر"],
+                        correctIndex: 1,
+                        explanation: "بررسی منبع معتبر و تاریخ انتشار از مهم‌ترین راه‌های تشخیص اخبار جعلی است."
+                    },
+                    {
+                        text: "دیپ‌فیک (Deepfake) چیست؟",
+                        options: ["یک نوع ویروس کامپیوتری", "تکنیک جعل ویدیو و صدا با هوش مصنوعی", "یک سایت خبری معتبر", "نوعی رمزنگاری اطلاعات"],
+                        correctIndex: 1,
+                        explanation: "دیپ‌فیک استفاده از هوش مصنوعی برای ساخت ویدیوها و صداهای جعلی اما بسیار واقع‌گرایانه است."
+                    },
+                    {
+                        text: "چرا اخبار جعلی معمولاً روی احساسات (خشم، ترس، امید) دست می‌گذارند؟",
+                        options: ["چون نویسندگان احساساتی هستند", "برای اینکه منطق و تفکر انتقادی مخاطب را دور بزنند", "چون اخبار واقعی خسته‌کننده هستند", "برای زیبایی متن"],
+                        correctIndex: 1,
+                        explanation: "برانگیختن احساسات باعث می‌شود مخاطب بدون تفکر منطقی، خبر را باور کرده و بازنشر کند."
+                    }
+                ]
+            },
+            {
+                id: 7,
+                title: "پشت پرده رسانه (مالکیت و اقتصاد)",
+                description: "بررسی نقش پول و مالکیت در تولید محتوای رسانه‌ای و مفهوم «اگر محصول رایگان است، شما محصول هستید».",
+                content: `
+                    <div class="space-y-8 animate-fade-in">
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4 flex items-center gap-2">مقدمه: قانون طلایی رسانه</h3>
+                            <p>یک ضرب‌المثل قدیمی می‌گوید: «هر که پولِ ویولن‌زن را می‌دهد، آهنگ را هم او انتخاب می‌کند.» در دنیای رسانه، هیچ محتوایی (اعم از فیلم، خبر، بازی یا اپلیکیشن) به صورت کاملاً «مجانی» تولید نمی‌شود. هزینه‌های تولید بسیار بالاست؛ پس باید پرسید: چرا این محتوا به رایگان در اختیار من قرار گرفته است؟</p>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">بخش اول: اگر محصول رایگان است، «شما» محصول هستید!</h3>
+                            <p>بسیاری از ما از اینستاگرام، تلگرام یا یوتیوب به رایگان استفاده می‌کنیم. اما حقیقت این است که ما «مشتری» این شرکت‌ها نیستیم، بلکه ما «محصول» آنها هستیم.</p>
+                            <div class="bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-lg mt-4">
+                                <p class="text-blue-800 text-sm">رسانه‌ها «توجه» و «داده‌های شخصی» ما را به تبلیغ‌دهندگان می‌فروشند. هر لایک، جستجو و مکث روی یک عکس، اطلاعاتی درباره علایق ما به شرکت‌های بزرگ می‌دهد تا آنها بتوانند دقیق‌تر به ما کالا بفروشند.</p>
+                            </div>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">بخش دوم: انواع مالکیت رسانه و تأثیر آن بر محتوا</h3>
+                            <p class="mb-4">صاحبان رسانه اهداف متفاوتی دارند که مستقیماً روی چیزی که ما می‌بینیم اثر می‌گذارد:</p>
+                            <div class="grid md:grid-cols-3 gap-4">
+                                <div class="bg-white border border-slate-200 p-5 rounded-2xl shadow-sm">
+                                    <strong class="text-health-700 block mb-2 text-lg">رسانه‌های دولتی/حکومتی</strong>
+                                    <p class="text-slate-600 text-sm">هدفشان ترویج سیاست‌های رسمی، حفظ ثبات و گاهی تبلیغات سیاسی (Propaganda) است. بودجه آنها از مالیات یا منابع ملی تأمین می‌شود.</p>
+                                </div>
+                                <div class="bg-white border border-slate-200 p-5 rounded-2xl shadow-sm">
+                                    <strong class="text-health-700 block mb-2 text-lg">رسانه‌های تجاری (خصوصی)</strong>
+                                    <p class="text-slate-600 text-sm">هدف اصلی آنها سودآوری است. آنها محتوایی تولید می‌کنند که بیشترین مخاطب را جذب کند تا تبلیغات بیشتری بگیرند (حتی اگر آن محتوا زرد یا بی‌ارزش باشد).</p>
+                                </div>
+                                <div class="bg-white border border-slate-200 p-5 rounded-2xl shadow-sm">
+                                    <strong class="text-health-700 block mb-2 text-lg">رسانه‌های عمومی</strong>
+                                    <p class="text-slate-600 text-sm">تلاش می‌کنند مستقل از دولت و بازرگانی عمل کنند و بودجه‌شان را مردم می‌دهند تا فرهنگ و آموزش را ارتقا دهند (هرچند همیشه در معرض فشار هستند).</p>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">بخش سوم: تمرکز مالکیت (غول‌های رسانه‌ای)</h3>
+                            <p>آیا می‌دانستید که بیش از ۹۰ درصد رسانه‌های بزرگ جهان (هالیوود، شبکه‌های خبری جهانی، انتشاراتی‌ها) تنها در اختیار ۵ یا ۶ شرکت غول‌آسا (مثل دیزنی، وارنر، سونی و...) هستند؟</p>
+                            <div class="bg-red-50 p-4 rounded-xl border border-red-100 mt-4">
+                                <strong class="text-red-900 block mb-1">خطر تمرکز مالکیت</strong>
+                                <p class="text-red-800 text-sm">وقتی تنوع مالکان کم باشد، تنوع ایده‌ها هم کم می‌شود. این غول‌ها تصمیم می‌گیرند که مردم جهان به چه چیزی بخندند، از چه چیزی بترسند و چه سبک زندگی‌ای را انتخاب کنند.</p>
+                            </div>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">بخش چهارم: سانسور اقتصادی</h3>
+                            <p>سانسور همیشه توسط دولت‌ها انجام نمی‌شود؛ گاهی «پول» سانسور می‌کند.</p>
+                            <div class="bg-white border border-slate-200 p-4 rounded-xl shadow-sm mt-4">
+                                <strong class="text-health-700 block mb-2">مثال:</strong>
+                                <p class="text-slate-600 text-sm">اگر یک روزنامه، بخش بزرگی از درآمدش را از یک شرکت خودروسازی تأمین کند، آیا جرأت می‌کند گزارشی درباره نقص فنی خودروهای آن شرکت منتشر کند؟ احتمالاً خیر. به این پدیده «خودسانسوری برای بقای اقتصادی» می‌گویند.</p>
+                            </div>
+                        </section>
+
+                        <section class="bg-white border-2 border-dashed border-health-300 p-6 rounded-2xl">
+                            <h3 class="text-xl font-bold text-health-800 mb-4">فعالیت عملی: ردِ پول را بگیرید (Follow the Money)</h3>
+                            <p class="mb-3 text-slate-700">یک خبرگزاری یا شبکه تلویزیونی (داخلی یا خارجی) را انتخاب کنید و تحقیق کنید:</p>
+                            <ul class="list-disc list-inside space-y-2 text-slate-600 text-sm">
+                                <li>مالک اصلی آن کیست؟ (دولت؟ یک میلیاردر؟ یا یک هلدینگ تجاری؟)</li>
+                                <li>درآمد آن از کجا تأمین می‌شود؟ (تبلیغات؟ بودجه دولتی؟ یا اشتراک ماهانه؟)</li>
+                                <li>آیا می‌توانید مثالی بزنید که این رسانه به خاطر منافع مالکش، خبری را بزرگنمایی یا سانسور کرده باشد؟</li>
+                            </ul>
+                        </section>
+
+                        <div class="bg-health-50 border-r-4 border-health-500 p-6 rounded-l-2xl my-6">
+                            <strong class="text-health-900 block mb-2 text-lg">خلاصه جلسه</strong>
+                            <p class="text-health-800 m-0">سواد رسانه‌ای در این جلسه به ما هشدار می‌دهد: «هیچ ناهار مجانی‌ای وجود ندارد.» وقتی می‌دانیم پشت یک پیام رسانه‌ای چه قدرت اقتصادی یا سیاسی‌ای ایستاده است، دیگر به راحتی فریب ظاهرِ خیرخواهانه یا سرگرم‌کننده آن را نمی‌خوریم. ما یاد می‌گیریم که بپرسیم: «این پیام به نفع چه کسی است؟»</p>
+                        </div>
+                    </div>
+                `,
+                imageUrl: "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&q=80&w=1000",
+                visualAnalysisPrompt: "به نظر شما این تصویر چگونه رابطه بین پول و رسانه را نشان می‌دهد؟",
+                factOrMyth: [
+                    {
+                        id: 1,
+                        statement: "اگر از یک سرویس آنلاین به رایگان استفاده می‌کنید، احتمالاً شما محصول هستید.",
+                        isFact: true,
+                        explanation: "بله، در این حالت داده‌ها و توجه شما به تبلیغ‌دهندگان فروخته می‌شود."
+                    },
+                    {
+                        id: 2,
+                        statement: "مالکیت رسانه هیچ تأثیری بر محتوای آن ندارد.",
+                        isFact: false,
+                        explanation: "خیر، مالکان رسانه (دولت، شرکت‌ها) بر اساس منافع خود، محتوا را جهت‌دهی یا سانسور می‌کنند."
+                    },
+                    {
+                        id: 3,
+                        statement: "تمرکز مالکیت رسانه‌ای باعث تنوع بیشتر نظرات در جامعه می‌شود.",
+                        isFact: false,
+                        explanation: "خیر، وقتی چند شرکت محدود مالک اکثر رسانه‌ها باشند، تنوع صداها و ایده‌ها کاهش می‌یابد."
+                    }
+                ],
+                quiz: [
+                    {
+                        text: "منظور از جمله «پولش را چه کسی می‌دهد؟» در سواد رسانه‌ای چیست؟",
+                        options: ["هزینه اینترنت چقدر است؟", "شناسایی منافع اقتصادی پشت پرده یک پیام", "حقوق خبرنگاران چقدر است؟", "قیمت روزنامه چند است؟"],
+                        correctIndex: 1,
+                        explanation: "شناخت منبع مالی رسانه به ما کمک می‌کند تا سوگیری‌ها و اهداف پنهان آن را بهتر درک کنیم."
+                    },
+                    {
+                        text: "خودسانسوری اقتصادی یعنی چه؟",
+                        options: ["سانسور توسط دولت", "سانسور توسط مخاطبان", "حذف خبر برای حفظ منافع مالی و از دست ندادن تبلیغات", "سانسور به خاطر مسائل اخلاقی"],
+                        correctIndex: 2,
+                        explanation: "گاهی رسانه‌ها برای از دست ندادن حامیان مالی خود، از انتشار برخی اخبار خودداری می‌کنند."
+                    },
+                    {
+                        text: "هدف اصلی رسانه‌های تجاری چیست؟",
+                        options: ["آموزش رایگان", "سودآوری و جذب مخاطب حداکثری", "حفظ امنیت ملی", "ترویج فرهنگ"],
+                        correctIndex: 1,
+                        explanation: "رسانه‌های تجاری به عنوان یک کسب‌وکار، هدف اصلی‌شان کسب سود از طریق جذب مخاطب و تبلیغات است."
+                    }
+                ]
+            },
+            {
+                id: 8,
+                title: "عملیات روانی و تکنیک‌های نفوذ",
+                description: "بررسی مفهوم عملیات روانی، تکنیک‌های پیشرفته نفوذ و اقناع، و تأثیر آن بر افکار عمومی.",
+                content: `
+                    <div class="space-y-8 animate-fade-in">
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4 flex items-center gap-2">مقدمه: جنگ بدون خونریزی</h3>
+                            <p>در گذشته، کشورها برای تسلط بر یکدیگر از ابزارهای نظامی استفاده می‌کردند؛ اما امروزه رسانه‌ها ابزار اصلی «نفوذ» هستند. عملیات روانی (Psychological Operations) یعنی استفاده برنامه‌ریزی‌شده از رسانه‌ها برای القای اطلاعات و نشانه‌ها به مخاطب، با هدف تغییر رفتار و نگرش او. در این حالت، هدف تسخیر «خاک» نیست، بلکه تسخیر «افکار» است.</p>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">بخش اول: تکنیک‌های پیشرفته نفوذ و اقناع</h3>
+                            <p class="mb-4">رسانه‌ها در سطوح کلان از روش‌های زیر برای جهت‌دهی به افکار عمومی استفاده می‌کنند:</p>
+                            
+                            <div class="space-y-4">
+                                <div class="bg-white border border-slate-200 p-5 rounded-2xl shadow-sm">
+                                    <strong class="text-health-700 block mb-2 text-lg">برچسب‌زنی (Labeling)</strong>
+                                    <p class="text-slate-600 text-sm mb-2">استفاده از کلمات مثبت یا منفی برای برانگیختن احساسات، بدون ارائه دلیل.</p>
+                                    <div class="bg-slate-50 p-3 rounded-lg text-xs text-slate-500">
+                                        <strong>مثال:</strong> چسباندن القابی مثل «تندرو»، «آزادی‌خواه»، «دیکتاتور» یا «قهرمان» به یک فرد یا جریان برای قضاوت زودهنگام مخاطب.
+                                    </div>
+                                </div>
+
+                                <div class="bg-white border border-slate-200 p-5 rounded-2xl shadow-sm">
+                                    <strong class="text-health-700 block mb-2 text-lg">دروغ بزرگ (Big Lie)</strong>
+                                    <p class="text-slate-600 text-sm">تکنیکی که می‌گوید اگر دروغی را به اندازه کافی بزرگ بگویید و مدام تکرار کنید، مردم در نهایت آن را باور می‌کنند؛ چون ذهن تصور نمی‌کند کسی جرأت داشته باشد حقیقتی به این بزرگی را جعل کند.</p>
+                                </div>
+
+                                <div class="bg-white border border-slate-200 p-5 rounded-2xl shadow-sm">
+                                    <strong class="text-health-700 block mb-2 text-lg">پاره‌حقیقت‌گویی (Card Stacking)</strong>
+                                    <p class="text-slate-600 text-sm">در این روش، رسانه بخشی از واقعیت را که به نفع اوست می‌گوید و بخش‌های دیگر را که ممکن است نظر مخاطب را عوض کند، حذف می‌کند. (دروغ نمی‌گوید، اما تمامِ حقیقت را هم نمی‌گوید!)</p>
+                                </div>
+
+                                <div class="bg-white border border-slate-200 p-5 rounded-2xl shadow-sm">
+                                    <strong class="text-health-700 block mb-2 text-lg">تکنیک انتقال (Transfer)</strong>
+                                    <p class="text-slate-600 text-sm mb-2">پیوند دادن اعتبار یا منفور بودنِ یک چیز به چیز دیگر.</p>
+                                    <div class="bg-slate-50 p-3 rounded-lg text-xs text-slate-500">
+                                        <strong>مثال:</strong> استفاده از نمادهای مذهبی یا ملی در کنار یک شخصیت سیاسی برای جلب اعتماد مردم.
+                                    </div>
+                                </div>
+
+                                <div class="bg-white border border-slate-200 p-5 rounded-2xl shadow-sm">
+                                    <strong class="text-health-700 block mb-2 text-lg">اهریمن‌سازی (Demonization)</strong>
+                                    <p class="text-slate-600 text-sm">تصویری کاملاً غیرانسانی و شیطانی از دشمن ارائه دادن، تا هرگونه اقدام علیه او در نظر مخاطب موجه جلوه کند.</p>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">بخش دوم: بمباران اطلاعاتی و ابهام</h3>
+                            <p>گاهی هدف رسانه، «باوراندن» یک چیز نیست، بلکه «گیج کردن» مخاطب است. وقتی اخبار متناقض و انبوه درباره یک واقعه منتشر می‌شود، مخاطب دچار خستگی ذهنی شده و در نهایت می‌گوید: «اصلاً معلوم نیست حقیقت چیست!»</p>
+                            <div class="bg-orange-50 border-l-4 border-orange-400 p-4 rounded-r-lg mt-4">
+                                <p class="text-orange-800 text-sm">در این فضا، حقیقت گم می‌شود و مردم نسبت به همه چیز بی‌تفاوت یا بدبین می‌شوند. این یکی از خطرناک‌ترین نتایج عملیات روانی است.</p>
+                            </div>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">بخش سوم: مارپیچ سکوت (Spiral of Silence)</h3>
+                            <p>رسانه‌ها می‌توانند این حس را القا کنند که اکثریت جامعه با یک نظر خاص موافق هستند. کسانی که نظر متفاوتی دارند، از ترس انزوا یا طرد شدن، سکوت می‌کنند. این سکوت باعث می‌شود نظرِ اکثریتِ ساختگی، قوی‌تر به نظر برسد و به تدریج نظرات مخالف کاملاً حذف شوند.</p>
+                        </section>
+
+                        <section class="bg-white border-2 border-dashed border-health-300 p-6 rounded-2xl">
+                            <h3 class="text-xl font-bold text-health-800 mb-4">فعالیت عملی: کالبدشکافی یک پیام سیاسی</h3>
+                            <p class="mb-3 text-slate-700">یک سخنرانی، پوستر یا کلیپ کوتاه سیاسی (داخلی یا خارجی) را انتخاب کنید:</p>
+                            <ul class="list-disc list-inside space-y-2 text-slate-600 text-sm">
+                                <li>آیا در آن از کلمات احساسی برای برچسب‌زنی استفاده شده است؟</li>
+                                <li>کدام بخش از واقعیت ممکن است در این پیام سانسور شده باشد؟</li>
+                                <li>این پیام سعی دارد شما را نسبت به چه کسی خشمگین یا به چه کسی امیدوار کند؟</li>
+                            </ul>
+                        </section>
+
+                        <div class="bg-health-50 border-r-4 border-health-500 p-6 rounded-l-2xl my-6">
+                            <strong class="text-health-900 block mb-2 text-lg">خلاصه جلسه</strong>
+                            <p class="text-health-800 m-0">سواد رسانه‌ای به ما می‌گوید که در طوفان عملیات روانی، «احساسات» بدترین مشاور هستند. رسانه‌ها با تحریک خشم، ترس یا عشق، عقلانیت ما را گروگان می‌گیرند. شناخت این تکنیک‌ها به ما کمک می‌کند تا به جای واکنش‌های احساسی و سریع، با «تفکر انتقادی» با پیام‌ها مواجه شویم.</p>
+                        </div>
+                    </div>
+                `,
+                imageUrl: "https://images.unsplash.com/photo-1555421689-d68471e189f2?auto=format&fit=crop&q=80&w=1000",
+                visualAnalysisPrompt: "در این تصویر چه عناصری برای تأثیرگذاری بر احساسات مخاطب (ترس، امید، قدرت) به کار رفته است؟",
+                factOrMyth: [
+                    {
+                        id: 1,
+                        statement: "تکنیک «دروغ بزرگ» بر این فرض استوار است که مردم دروغ‌های کوچک را راحت‌تر باور می‌کنند.",
+                        isFact: false,
+                        explanation: "خیر، این تکنیک می‌گوید اگر دروغ خیلی بزرگ باشد، مردم باور می‌کنند چون فکر نمی‌کنند کسی جرأت گفتن چنین دروغی را داشته باشد."
+                    },
+                    {
+                        id: 2,
+                        statement: "در تکنیک «پاره‌حقیقت‌گویی»، رسانه دروغ نمی‌گوید اما بخشی از حقیقت را پنهان می‌کند.",
+                        isFact: true,
+                        explanation: "بله، با حذف بخش‌های مخالف، تصویری یک‌جانبه ارائه می‌دهد."
+                    },
+                    {
+                        id: 3,
+                        statement: "هدف عملیات روانی، تسخیر خاک و سرزمین است.",
+                        isFact: false,
+                        explanation: "خیر، هدف اصلی عملیات روانی تسخیر افکار و تغییر رفتار مخاطبان است."
+                    }
+                ],
+                quiz: [
+                    {
+                        text: "استفاده از القابی مثل «تندرو» یا «خائن» بدون ارائه دلیل، کدام تکنیک است؟",
+                        options: ["انتقال", "برچسب‌زنی (Labeling)", "دروغ بزرگ", "مارپیچ سکوت"],
+                        correctIndex: 1,
+                        explanation: "برچسب‌زنی استفاده از کلمات باردار برای تخریب یا تایید یک شخص یا ایده بدون ارائه دلیل منطقی است."
+                    },
+                    {
+                        text: "تکنیک «انتقال» (Transfer) چگونه عمل می‌کند؟",
+                        options: ["انتقال پول به حساب رسانه", "پیوند دادن اعتبار یک نماد محبوب (مثل پرچم) به یک شخص یا ایده", "انتقال خبر از یک سایت به سایت دیگر", "ترجمه خبر به زبان دیگر"],
+                        correctIndex: 1,
+                        explanation: "در تکنیک انتقال، احساسات مثبت یا منفی نسبت به یک نماد، به موضوع دیگری منتقل می‌شود."
+                    },
+                    {
+                        text: "نتیجه «مارپیچ سکوت» چیست؟",
+                        options: ["افزایش بحث و گفتگو", "حذف تدریجی نظرات مخالف از ترس انزوا", "افزایش سروصدا در رسانه", "سکوت مجریان خبری"],
+                        correctIndex: 1,
+                        explanation: "مارپیچ سکوت باعث می‌شود افرادی که فکر می‌کنند در اقلیت هستند، از ترس انزوا سکوت کنند."
+                    }
+                ]
+            },
+            {
+                id: 9,
+                title: "رسانه و سلامت (جسم و روان در عصر دیجیتال)",
+                description: "بررسی تأثیرات رسانه‌ها بر سلامت جسم و روان، از جمله عزت‌نفس، تصویر بدنی، و آسیب‌های فیزیکی ناشی از استفاده نادرست از ابزارهای دیجیتال.",
+                videoUrl: "https://www.aparat.com/video/video/embed/videohash/l26463h/vt/frame",
+                content: `
+                    <div class="space-y-8 animate-fade-in">
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4 flex items-center gap-2">مقدمه: فراتر از یک نمایشگر</h3>
+                            <p>ما معمولاً فکر می‌کنیم رسانه چیزی «بیرون» از ماست، اما واقعیت این است که تعامل با دنیای دیجیتال، واکنش‌های بیولوژیکی و روانی عمیقی در بدن ما ایجاد می‌کند. در این جلسه بررسی می‌کنیم که چگونه از آسیب‌های پنهان رسانه‌ها در امان بمانیم.</p>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">بخش اول: سلامت روان و «تله مقایسه»</h3>
+                            <p>یکی از بزرگترین چالش‌های سلامت در عصر رسانه‌های اجتماعی، ضربه به عزت‌نفس است.</p>
+                            <div class="grid md:grid-cols-2 gap-4 mt-4">
+                                <div class="bg-white border border-slate-200 p-5 rounded-2xl shadow-sm">
+                                    <strong class="text-health-700 block mb-2">زیباییِ فیلتر شده</strong>
+                                    <p class="text-slate-600 text-sm">رسانه‌ها (به‌ویژه اینستاگرام و تیک‌تاک) نسخه‌ای دستکاری شده و بی‌نقص از چهره و بدن انسان‌ها را نشان می‌دهند. این موضوع باعث می‌شود مخاطب (به‌خصوص نوجوانان) دچار «بدشکلی‌هراسی» شود و احساس کند بدن او به اندازه کافی خوب نیست.</p>
+                                </div>
+                                <div class="bg-white border border-slate-200 p-5 rounded-2xl shadow-sm">
+                                    <strong class="text-health-700 block mb-2">مقایسه زندگی معمولی با پشت‌صحنه دیگران</strong>
+                                    <p class="text-slate-600 text-sm">ما لحظات معمولی و دشوار زندگی خود را با لحظات درخشان و گزینش‌شده دیگران مقایسه می‌کنیم که منجر به افسردگی و اضطراب می‌شود.</p>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">بخش دوم: سلامت جسم و ارگونومی دیجیتال</h3>
+                            <p>استفاده مداوم از ابزارهای رسانه‌ای می‌تواند آسیب‌های فیزیکی پایداری ایجاد کند:</p>
+                            <div class="space-y-3 mt-4">
+                                <div class="bg-red-50 p-4 rounded-xl border border-red-100 flex gap-4">
+                                    <div class="shrink-0 text-red-500"><i data-lucide="smartphone" class="w-6 h-6"></i></div>
+                                    <div>
+                                        <strong class="text-red-900 block mb-1">سندرم گردن پیامکی (Text Neck)</strong>
+                                        <p class="text-red-800 text-sm">خم شدن مداوم روی گوشی، فشاری معادل ۲۷ کیلوگرم به مهره‌های گردن وارد می‌کند.</p>
+                                    </div>
+                                </div>
+                                <div class="bg-blue-50 p-4 rounded-xl border border-blue-100 flex gap-4">
+                                    <div class="shrink-0 text-blue-500"><i data-lucide="moon" class="w-6 h-6"></i></div>
+                                    <div>
+                                        <strong class="text-blue-900 block mb-1">نور آبی و اختلال خواب</strong>
+                                        <p class="text-blue-800 text-sm">نور آبی ساطع شده از نمایشگرها، ترشح هورمون ملاتونین (هورمون خواب) را متوقف می‌کند. این کار باعث می‌شود مغز تصور کند هنوز روز است، در نتیجه کیفیت خواب به شدت کاهش می‌یابد.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">بخش سوم: سلامت و اطلاعات پزشکی (دکتر گوگل!)</h3>
+                            <p>رسانه‌ها پر از توصیه‌های سلامتی، رژیم‌های غذایی عجیب و درمان‌های خانگی هستند.</p>
+                            <div class="bg-orange-50 border-l-4 border-orange-400 p-4 rounded-r-lg mt-4 space-y-4">
+                                <div>
+                                    <strong class="text-orange-900 block mb-1">خطر خودتشخیصی</strong>
+                                    <p class="text-orange-800 text-sm">جستجوی علائم بیماری در فضای مجازی می‌تواند منجر به «سایبرکندریا» (اضطراب بیماری دیجیتال) شود؛ وضعیتی که در آن فرد با خواندن اطلاعات غیرتخصصی، تصور می‌کند به بیماری‌های سختی مبتلا شده است.</p>
+                                </div>
+                                <div>
+                                    <strong class="text-orange-900 block mb-1">تبلیغات داروهای معجزه‌آسا</strong>
+                                    <p class="text-orange-800 text-sm">بسیاری از این تبلیغات توسط فنون اقناع (که در جلسه سوم خواندیم) ساخته شده‌اند تا محصولات غیراستاندارد را به فروش برسانند.</p>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">بخش چهارم: راهکارهای حفظ سلامت رسانه‌ای</h3>
+                            <p>برای اینکه رسانه بلای جانمان نشود، این قوانین را رعایت کنیم:</p>
+                            <ul class="space-y-3 mt-4">
+                                <li class="flex items-start gap-3 bg-emerald-50 p-3 rounded-lg">
+                                    <span class="bg-emerald-200 text-emerald-800 w-6 h-6 flex items-center justify-center rounded-full text-sm font-bold shrink-0">1</span>
+                                    <span class="text-emerald-900 text-sm"><strong>قانون ساعت طلایی:</strong> حداقل یک ساعت قبل از خواب، تمام نمایشگرها را خاموش کنید تا ملاتونین فرصت ترشح پیدا کند.</span>
+                                </li>
+                                <li class="flex items-start gap-3 bg-emerald-50 p-3 rounded-lg">
+                                    <span class="bg-emerald-200 text-emerald-800 w-6 h-6 flex items-center justify-center rounded-full text-sm font-bold shrink-0">2</span>
+                                    <span class="text-emerald-900 text-sm"><strong>فالو/آنفالو (پاکسازی محتوا):</strong> هر پیجی که باعث می‌شود نسبت به بدن یا زندگی خود احساس بدی پیدا کنید، آنفالو کنید. سلامتی روان شما مهم‌تر از پیگیری زندگی سلبریتی‌هاست.</span>
+                                </li>
+                                <li class="flex items-start gap-3 bg-emerald-50 p-3 rounded-lg">
+                                    <span class="bg-emerald-200 text-emerald-800 w-6 h-6 flex items-center justify-center rounded-full text-sm font-bold shrink-0">3</span>
+                                    <span class="text-emerald-900 text-sm"><strong>تکنیک چشم‌ها:</strong> هنگام کار با سیستم، مانیتور را هم‌سطح چشم قرار دهید تا فشار از روی گردن برداشته شود.</span>
+                                </li>
+                            </ul>
+                        </section>
+
+                        <section class="bg-white border-2 border-dashed border-health-300 p-6 rounded-2xl">
+                            <h3 class="text-xl font-bold text-health-800 mb-4">فعالیت عملی: چکاپ سلامت رسانه‌ای</h3>
+                            <p class="mb-3 text-slate-700">امشب قبل از خواب، به این سه مورد دقت کنید و یادداشت کنید:</p>
+                            <ul class="list-disc list-inside space-y-2 text-slate-600 text-sm">
+                                <li>آیا بلافاصله بعد از بیدار شدن و قبل از خواب گوشی چک می‌کنید؟ (نشانه اعتیاد دیجیتال)</li>
+                                <li>آیا هنگام استفاده از گوشی، شانه‌ها و گردن شما منقبض است؟</li>
+                                <li>یک پیج را پیدا کنید که محتوای آن به شما استرس می‌دهد و همین الان آن را «Mute» یا «Unfollow» کنید.</li>
+                            </ul>
+                        </section>
+
+                        <div class="bg-health-50 border-r-4 border-health-500 p-6 rounded-l-2xl my-6">
+                            <strong class="text-health-900 block mb-2 text-lg">خلاصه جلسه</strong>
+                            <p class="text-health-800 m-0">سواد رسانه‌ای فقط یک مهارت ذهنی نیست؛ یک مهارت زیستی است. بدن ما برای نشستن طولانی‌مدت پشت میز و دیدن تصاویر فیلترشده طراحی نشده است. با آگاهی از این تاثیرات، می‌توانیم تکنولوژی را به خدمت بگیریم، بدون اینکه سلامتی‌مان را فدای آن کنیم.</p>
+                        </div>
+                    </div>
+                `,
+                imageUrl: "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&q=80&w=1000",
+                visualAnalysisPrompt: "با توجه به تصویر، چه نشانه‌هایی از تأثیر فیزیکی یا روانی استفاده از ابزارهای دیجیتال را مشاهده می‌کنید؟",
+                factOrMyth: [
+                    {
+                        id: 1,
+                        statement: "نور آبی گوشی باعث می‌شود خواب بهتری داشته باشیم.",
+                        isFact: false,
+                        explanation: "خیر، نور آبی ترشح ملاتونین را مختل کرده و کیفیت خواب را کاهش می‌دهد."
+                    },
+                    {
+                        id: 2,
+                        statement: "دیدن تصاویر بی‌نقص دیگران در اینستاگرام می‌تواند باعث کاهش عزت‌نفس شود.",
+                        isFact: true,
+                        explanation: "بله، مقایسه زندگی واقعی خود با ویترین دیگران (تله مقایسه) آسیب‌زاست."
+                    },
+                    {
+                        id: 3,
+                        statement: "سندرم گردن پیامکی ناشی از خم شدن طولانی‌مدت روی گوشی است.",
+                        isFact: true,
+                        explanation: "بله، این حالت فشار زیادی به مهره‌های گردن وارد می‌کند."
+                    }
+                ],
+                quiz: [
+                    {
+                        text: "سایبرکندریا (Cyberchondria) چیست؟",
+                        options: ["نوعی بازی کامپیوتری", "اضطراب ناشی از جستجوی علائم بیماری در اینترنت", "ویروس گوشی موبایل", "نوعی ورزش گردن"],
+                        correctIndex: 1,
+                        explanation: "سایبرکندریا یا خودبیمارانگاری اینترنتی، اضطرابی است که با جستجوی مداوم علائم بیماری در اینترنت ایجاد می‌شود."
+                    },
+                    {
+                        text: "قانون «ساعت طلایی» چه می‌گوید؟",
+                        options: ["یک ساعت در روز بازی کنید", "بهترین زمان پست گذاشتن ساعت ۹ شب است", "یک ساعت قبل از خواب، نمایشگرها را خاموش کنید", "صبح‌ها یک ساعت زودتر بیدار شوید"],
+                        correctIndex: 2,
+                        explanation: "خاموش کردن نمایشگرها یک ساعت قبل از خواب به ترشح ملاتونین و بهبود کیفیت خواب کمک می‌کند."
+                    },
+                    {
+                        text: "برای جلوگیری از آسیب گردن هنگام کار با گوشی چه باید کرد؟",
+                        options: ["دراز کشیدن", "بالا آوردن گوشی تا سطح چشم", "استفاده از گردنبند طبی", "خم کردن بیشتر سر"],
+                        correctIndex: 1,
+                        explanation: "بالا آوردن گوشی تا سطح چشم باعث کاهش فشار بر مهره‌های گردن می‌شود."
+                    }
+                ]
+            },
+            {
+                id: 10,
+                title: "اخلاق رسانه‌ای و ردپای دیجیتال",
+                description: "بررسی مفهوم ردپای دیجیتال، اخلاق در فضای مجازی (Netiquette)، مسئولیت اجتماعی کاربران و راهکارهای حفاظت از حریم خصوصی.",
+                content: `
+                    <div class="space-y-8 animate-fade-in">
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4 flex items-center gap-2">مقدمه: ما دیگر فقط بیننده نیستیم!</h3>
+                            <p>در گذشته، مردم فقط مصرف‌کننده رسانه بودند (فقط تلویزیون می‌دیدند یا روزنامه می‌خواندند). اما امروز با وجود شبکه‌های اجتماعی، هر یک از ما خودمان یک «رسانه» هستیم. هر لایک، کامنت و اشتراک‌گذاری ما، باری اخلاقی و حقوقی دارد. در این جلسه یاد می‌گیریم که چگونه در این فضا، انسانیت و اخلاق را حفظ کنیم.</p>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">بخش اول: ردپای دیجیتال (Digital Footprint)</h3>
+                            <p>هر فعالیتی که شما در اینترنت انجام می‌دهید، اثری از خود به جای می‌گذارد که به آن «ردپای دیجیتال» می‌گویند.</p>
+                            <div class="grid md:grid-cols-2 gap-4 mt-4">
+                                <div class="bg-white border border-slate-200 p-5 rounded-2xl shadow-sm">
+                                    <strong class="text-health-700 block mb-2">ماندگاری</strong>
+                                    <p class="text-slate-600 text-sm">برخلاف حرف‌های شفاهی، محتوای دیجیتال (حتی اگر پاک شود) ممکن است در سرورها یا با اسکرین‌شات دیگران برای همیشه باقی بماند.</p>
+                                </div>
+                                <div class="bg-white border border-slate-200 p-5 rounded-2xl shadow-sm">
+                                    <strong class="text-health-700 block mb-2">هویت شغلی و تحصیلی</strong>
+                                    <p class="text-slate-600 text-sm">امروزه بسیاری از دانشگاه‌ها و شرکت‌های بزرگ، قبل از پذیرش افراد، «ردپای دیجیتال» آنها را در سال‌های گذشته بررسی می‌کنند تا با شخصیت واقعی آنها آشنا شوند.</p>
+                                </div>
+                            </div>
+                            <div class="bg-yellow-50 border-r-4 border-yellow-400 p-4 rounded-r-lg mt-4">
+                                <p class="text-yellow-800 text-sm font-bold">نکته طلایی: قبل از منتشر کردن هر چیزی از خود بپرسید: «آیا دوست دارم ۱۰ سال دیگر، رئیس شرکت یا فرزندم این مطلب را از من ببیند؟»</p>
+                            </div>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">بخش دوم: اخلاق در بازنشر و تعامل (Netiquette)</h3>
+                            <p>سواد رسانه‌ای در لایه اخلاقی، ما را به رعایت این موارد ملزم می‌کند:</p>
+                            <div class="space-y-3 mt-4">
+                                <div class="bg-blue-50 p-4 rounded-xl border border-blue-100 flex gap-4">
+                                    <div class="shrink-0 text-blue-500"><i data-lucide="shield" class="w-6 h-6"></i></div>
+                                    <div>
+                                        <strong class="text-blue-900 block mb-1">حفظ حریم خصوصی دیگران</strong>
+                                        <p class="text-blue-800 text-sm">هرگز عکس، ویدیو یا اسکرین‌شات چت‌های دیگران را بدون اجازه صریح آنها منتشر نکنید.</p>
+                                    </div>
+                                </div>
+                                <div class="bg-red-50 p-4 rounded-xl border border-red-100 flex gap-4">
+                                    <div class="shrink-0 text-red-500"><i data-lucide="message-circle-off" class="w-6 h-6"></i></div>
+                                    <div>
+                                        <strong class="text-red-900 block mb-1">پرهیز از خشونت کلامی (Cyberbullying)</strong>
+                                        <p class="text-red-800 text-sm">پشت نمایشگر بودن نباید باعث شود ادب را فراموش کنیم. کامنت‌های توهین‌آمیز می‌تواند آسیب‌های روانی جبران‌ناپذیری به گیرنده پیام وارد کند.</p>
+                                    </div>
+                                </div>
+                                <div class="bg-emerald-50 p-4 rounded-xl border border-emerald-100 flex gap-4">
+                                    <div class="shrink-0 text-emerald-500"><i data-lucide="copyright" class="w-6 h-6"></i></div>
+                                    <div>
+                                        <strong class="text-emerald-900 block mb-1">حق مالکیت معنوی (Copyright)</strong>
+                                        <p class="text-emerald-800 text-sm">هنگام استفاده از عکس یا متن دیگران، به منبع اصلی اشاره کنید.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">بخش سوم: مسئولیت اجتماعی؛ توقفِ زنجیره تخریب</h3>
+                            <p>هر کاربر در زنجیره انتقال پیام نقش دارد. اخلاق رسانه‌ای حکم می‌کند:</p>
+                            <ul class="space-y-2 mt-2 list-disc list-inside text-slate-700">
+                                <li><strong>زنجیره شایعه را قطع کنید:</strong> اگر از درستی خبری مطمئن نیستید، حتی اگر خیلی جذاب بود، آن را ارسال نکنید.</li>
+                                <li><strong>عدم حمایت از محتوای مبتذل یا خشونت‌آمیز:</strong> لایک کردن یا کامنت گذاشتن برای محتوای زرد، باعث می‌شود الگوریتم‌ها آن را به افراد بیشتری نشان دهند. با ندیدن و حمایت نکردن، به ارتقای سطح فرهنگ جامعه کمک کنید.</li>
+                            </ul>
+                        </section>
+
+                        <section>
+                            <h3 class="text-2xl font-bold text-health-900 mb-4">بخش چهارم: امنیت و صیانت از خود</h3>
+                            <p>بخشی از اخلاق نسبت به خودمان، محافظت از داده‌هایمان است:</p>
+                            <div class="grid md:grid-cols-2 gap-4 mt-4">
+                                <div class="bg-slate-100 p-4 rounded-xl">
+                                    <strong class="text-slate-900 block mb-1">اطلاعات حساس</strong>
+                                    <p class="text-slate-600 text-sm">آدرس دقیق منزل، لوکیشن لحظه‌ای و مدارک شناسایی را در فضای عمومی به اشتراک نگذارید.</p>
+                                </div>
+                                <div class="bg-slate-100 p-4 rounded-xl">
+                                    <strong class="text-slate-900 block mb-1">گذرواژه‌های قوی</strong>
+                                    <p class="text-slate-600 text-sm">از حریم شخصی خود با رمزهای پیچیده و تایید دو مرحله‌ای محافظت کنید.</p>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section class="bg-white border-2 border-dashed border-health-300 p-6 rounded-2xl">
+                            <h3 class="text-xl font-bold text-health-800 mb-4">فعالیت عملی پایانی: پاکسازی دیجیتال</h3>
+                            <ul class="list-decimal list-inside space-y-3 text-slate-700">
+                                <li>نام خود را در گوگل جستجو کنید؛ ببینید چه اطلاعاتی از شما در دسترس عموم است.</li>
+                                <li>به پست‌های قدیمی خود در شبکه‌های اجتماعی نگاهی بیندازید؛ اگر مطلبی هست که دیگر با افکار امروز شما سازگار نیست یا ممکن است به اعتبار شما آسیب بزند، آن را حذف یا آرشیو کنید.</li>
+                                <li>یک «منشور اخلاق رسانه‌ای شخصی» برای خود بنویسید (مثلاً: من هرگز بدون تحقیق خبر منتشر نمی‌کنم).</li>
+                            </ul>
+                        </section>
+
+                        <div class="bg-health-900 text-white p-8 rounded-3xl shadow-xl mt-8">
+                            <h3 class="text-2xl font-bold mb-4 text-emerald-400">خلاصه دوره (پیام نهایی)</h3>
+                            <p class="text-slate-300 leading-loose">دوره «تفکر و سواد رسانه‌ای» اینجا به پایان می‌رسد، اما سفر شما تازه آغاز شده است. سواد رسانه‌ای یعنی «بیداری». یعنی به جای آنکه اجازه دهید رسانه‌ها برای شما فکر کنند، خودتان با چشمان باز و ذهنی نقاد، دنیای اطرافتان را تحلیل کنید.</p>
+                            <div class="mt-6 text-center">
+                                <span class="inline-block bg-emerald-600 text-white px-6 py-2 rounded-full font-bold shadow-lg">به یاد داشته باشید: قدرت در دست کسی است که می‌پرسد «چرا؟».</span>
+                            </div>
+                        </div>
+                    </div>
+                `,
+                imageUrl: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&q=80&w=1000",
+                visualAnalysisPrompt: "با دیدن این تصویر، چه حسی نسبت به ردپای دیجیتال خود پیدا می‌کنید؟ آیا فکر می‌کنید ردپای شما امن است؟",
+                factOrMyth: [
+                    {
+                        id: 1,
+                        statement: "اگر پستی را پاک کنیم، برای همیشه از اینترنت حذف می‌شود.",
+                        isFact: false,
+                        explanation: "خیر، ممکن است در سرورها ذخیره شده باشد یا دیگران از آن اسکرین‌شات گرفته باشند."
+                    },
+                    {
+                        id: 2,
+                        statement: "ردپای دیجیتال می‌تواند بر آینده شغلی ما تأثیر بگذارد.",
+                        isFact: true,
+                        explanation: "بله، کارفرمایان ممکن است سوابق آنلاین ما را بررسی کنند."
+                    },
+                    {
+                        id: 3,
+                        statement: "انتشار عکس دیگران بدون اجازه آن‌ها، نقض اخلاق رسانه‌ای است.",
+                        isFact: true,
+                        explanation: "بله، حریم خصوصی افراد باید محترم شمرده شود."
+                    }
+                ],
+                quiz: [
+                    {
+                        text: "کدام گزینه تعریف «ردپای دیجیتال» است؟",
+                        options: ["اثر انگشت برای باز کردن گوشی", "اثری که فعالیت‌های آنلاین ما به جا می‌گذارد", "تاریخچه جستجوی گوگل که پاک شده", "محل فیزیکی سرورهای اینترنت"],
+                        correctIndex: 1,
+                        explanation: "ردپای دیجیتال شامل تمام اطلاعاتی است که از فعالیت‌های آنلاین ما (لایک‌ها، کامنت‌ها، جستجوها) به جا می‌ماند."
+                    },
+                    {
+                        text: "نتیکت (Netiquette) به چه معناست؟",
+                        options: ["سرعت اینترنت", "آداب و اخلاق معاشرت در فضای مجازی", "روش‌های هک کردن", "نوعی شبکه اجتماعی"],
+                        correctIndex: 1,
+                        explanation: "نتیکت ترکیبی از Network و Etiquette و به معنای آداب و رسوم رفتار اخلاقی در اینترنت است."
+                    },
+                    {
+                        text: "اگر از درستی یک خبر مطمئن نیستیم، بهترین کار چیست؟",
+                        options: ["ارسال برای همه گروه‌ها", "پرسیدن از ادمین کانال", "قطع زنجیره شایعه و عدم بازنشر", "لایک کردن آن"],
+                        correctIndex: 2,
+                        explanation: "مهم‌ترین مسئولیت اجتماعی ما در فضای مجازی، قطع زنجیره انتشار اخبار جعلی و شایعات است."
+                    }
+                ]
+            }
+        ];
+
+        // --- STATE MANAGEMENT ---
+        const state = {
+            currentSessionId: 1,
+            completedSessions: [],
+            activeTab: 'content',
+            visualRevealed: false,
+            isSidebarOpen: false,
+            game: {
+                currentIndex: 0,
+                score: 0,
+                finished: false,
+                feedback: null, // 'correct' | 'incorrect' | null
+                feedbackTimeout: null
+            },
+            quiz: {
+                userAnswers: [],
+                submitted: false
+            }
+        };
+
+        // --- INITIALIZATION ---
+        function init() {
+            // Load progress
+            const saved = localStorage.getItem('completedSessions');
+            if (saved) {
+                try {
+                    state.completedSessions = JSON.parse(saved);
+                } catch (e) {
+                    console.error("Failed to parse saved progress", e);
+                }
+            }
+
+            // Init quiz state for first session
+            resetQuizState(sessions[0]);
+            
+            renderApp();
+        }
+
+        function resetGameState() {
+            if (state.game.feedbackTimeout) clearTimeout(state.game.feedbackTimeout);
+            state.game = {
+                currentIndex: 0,
+                score: 0,
+                finished: false,
+                feedback: null,
+                feedbackTimeout: null
+            };
+        }
+
+        function resetQuizState(session) {
+            state.quiz = {
+                userAnswers: new Array(session.quiz.length).fill(-1),
+                submitted: false
+            };
+        }
+
+        // --- ACTIONS ---
+        window.app = {
+            selectSession: (id) => {
+                state.currentSessionId = id;
+                state.activeTab = 'content';
+                state.visualRevealed = false;
+                state.isSidebarOpen = false;
+                
+                const session = sessions.find(s => s.id === id);
+                resetGameState();
+                resetQuizState(session);
+                
+                renderApp();
+            },
+            
+            toggleSidebar: () => {
+                state.isSidebarOpen = !state.isSidebarOpen;
+                renderApp();
+            },
+
+            setTab: (tabId) => {
+                state.activeTab = tabId;
+                renderApp();
+            },
+
+            revealVisual: () => {
+                state.visualRevealed = true;
+                renderApp();
+            },
+
+            // Game Actions
+            handleGameGuess: (guessIsFact) => {
+                const session = sessions.find(s => s.id === state.currentSessionId);
+                const items = session.factOrMyth;
+                const currentItem = items[state.game.currentIndex];
+                const isCorrect = guessIsFact === currentItem.isFact;
+
+                state.game.feedback = isCorrect ? 'correct' : 'incorrect';
+                if (isCorrect) state.game.score++;
+                
+                renderApp();
+
+                state.game.feedbackTimeout = setTimeout(() => {
+                    state.game.feedback = null;
+                    if (state.game.currentIndex < items.length - 1) {
+                        state.game.currentIndex++;
+                    } else {
+                        state.game.finished = true;
+                    }
+                    renderApp();
+                }, 2500);
+            },
+
+            resetGame: () => {
+                resetGameState();
+                renderApp();
+            },
+
+            // Quiz Actions
+            handleQuizSelect: (qIdx, oIdx) => {
+                if (state.quiz.submitted) return;
+                state.quiz.userAnswers[qIdx] = oIdx;
+                renderApp();
+            },
+
+            submitQuiz: () => {
+                const session = sessions.find(s => s.id === state.currentSessionId);
+                if (state.quiz.userAnswers.includes(-1)) {
+                    alert("لطفاً به تمام سوالات پاسخ دهید.");
+                    return;
+                }
+                
+                state.quiz.submitted = true;
+                
+                // Calculate score
+                const score = state.quiz.userAnswers.reduce((acc, ans, idx) => {
+                    return acc + (ans === session.quiz[idx].correctIndex ? 1 : 0);
+                }, 0);
+
+                // Mark complete if score > 50%
+                if (score >= Math.ceil(session.quiz.length / 2)) {
+                    if (!state.completedSessions.includes(session.id)) {
+                        state.completedSessions.push(session.id);
+                        localStorage.setItem('completedSessions', JSON.stringify(state.completedSessions));
+                    }
+                }
+                renderApp();
+            },
+
+            resetQuiz: () => {
+                const session = sessions.find(s => s.id === state.currentSessionId);
+                resetQuizState(session);
+                renderApp();
+            }
+        };
+
+        // --- RENDER FUNCTIONS ---
+        function renderApp() {
+            const root = document.getElementById('app-root');
+            const currentSession = sessions.find(s => s.id === state.currentSessionId) || sessions[0];
+            
+            root.innerHTML = `
+                ${renderMobileHeader()}
+                ${renderSidebarOverlay()}
+                ${renderSidebar()}
+                ${renderMainContent(currentSession)}
+            `;
+            
+            // Initialize Icons
+            lucide.createIcons();
+        }
+
+        function renderMobileHeader() {
+            return `
+                <div class="lg:hidden fixed top-0 left-0 right-0 h-16 bg-white border-b z-30 flex items-center justify-between px-4 shadow-sm">
+                    <div class="flex items-center gap-2">
+                        <button onclick="app.toggleSidebar()" class="p-2 text-slate-600 hover:bg-slate-100 rounded-lg">
+                            <i data-lucide="menu" class="w-6 h-6"></i>
+                        </button>
+                        <span class="font-bold text-health-900 flex items-center gap-2">
+                            <i data-lucide="graduation-cap" class="text-health-600 w-5 h-5"></i>
+                            سواد سلامت رسانه‌ای
+                        </span>
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderSidebarOverlay() {
+            if (!state.isSidebarOpen) return '';
+            return `<div class="fixed inset-0 bg-black/50 z-40 lg:hidden backdrop-blur-sm" onclick="app.toggleSidebar()"></div>`;
+        }
+
+        function renderSidebar() {
+            const sidebarClasses = `
+                fixed lg:sticky top-0 right-0 h-screen w-80 bg-white border-l shadow-lg z-50 transform transition-transform duration-300 ease-in-out flex flex-col
+                ${state.isSidebarOpen ? 'translate-x-0' : 'translate-x-full lg:translate-x-0'}
+            `;
+
+            let listHtml = sessions.map((session, index) => {
+                const isCompleted = state.completedSessions.includes(session.id);
+                const isActive = state.currentSessionId === session.id;
+                
+                let iconHtml = '';
+                if (isCompleted) {
+                    iconHtml = `<i data-lucide="check-circle" class="w-[18px] h-[18px] text-health-500"></i>`;
+                } else if (isActive) {
+                    iconHtml = `<i data-lucide="play-circle" class="w-[18px] h-[18px] text-health-600 animate-pulse"></i>`;
+                } else {
+                    iconHtml = `<i data-lucide="circle" class="w-[18px] h-[18px] text-slate-300"></i>`;
+                }
+
+                return `
+                    <button
+                        onclick="app.selectSession(${session.id})"
+                        class="w-full text-right px-4 py-3 border-l-4 transition-all hover:bg-slate-50 flex items-start gap-3
+                        ${isActive ? 'border-health-600 bg-health-50/50' : 'border-transparent text-slate-600'}"
+                    >
+                        <div class="mt-1 flex-shrink-0">${iconHtml}</div>
+                        <div>
+                            <div class="text-xs font-semibold text-slate-400 mb-1">جلسه ${index + 1}</div>
+                            <div class="text-sm font-medium leading-tight ${isActive ? 'text-health-900' : 'text-slate-700'}">
+                                ${session.title}
+                            </div>
+                        </div>
+                    </button>
+                `;
+            }).join('');
+
+            return `
+                <div class="${sidebarClasses}">
+                    <div class="flex items-center justify-between p-4 border-b h-16 flex-shrink-0">
+                        <h1 class="font-bold text-health-900 text-lg flex items-center gap-2">
+                            <i data-lucide="graduation-cap" class="text-health-600 w-5 h-5"></i>
+                            سواد سلامت رسانه‌ای
+                        </h1>
+                        <button onclick="app.toggleSidebar()" class="lg:hidden p-1 text-slate-500">
+                            <i data-lucide="x" class="w-6 h-6"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="flex-1 overflow-y-auto custom-scrollbar py-2">
+                        ${listHtml}
+                    </div>
+
+                    <div class="p-4 border-t bg-slate-50 flex-shrink-0">
+                        <div class="bg-slate-100 rounded-lg p-4 text-xs text-slate-500">
+                            <p class="font-bold text-slate-700 mb-2">ارتباط با مدرس</p>
+                            <p class="flex items-center gap-2 mb-1"><i data-lucide="mail" class="w-3 h-3"></i> healcono@gmail.com</p>
+                            <p class="flex items-center gap-2"><i data-lucide="instagram" class="w-3 h-3"></i> @healthcono</p>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderMainContent(session) {
+            const progress = Math.round((state.completedSessions.length / sessions.length) * 100);
+            
+            return `
+                <main id="main-content" class="flex-1 w-full lg:w-auto pt-16 lg:pt-0 overflow-y-auto h-screen scroll-smooth custom-scrollbar relative">
+                    <div class="max-w-4xl mx-auto p-4 md:p-8 pb-32">
+                        <!-- Header Stats -->
+                        <div class="mb-6 flex items-center justify-between">
+                            <div>
+                                <h2 class="text-sm font-semibold text-slate-500 uppercase tracking-wider mb-1">دوره آموزشی دانشگاهی</h2>
+                                <div class="text-xs text-slate-400">Dr. Fatemeh Zarei</div>
+                            </div>
+                            <div class="flex flex-col items-end">
+                                <span class="text-sm font-medium text-health-700 mb-1">
+                                    پیشرفت دوره: ${progress}%
+                                </span>
+                                <div class="w-32 h-2 bg-slate-200 rounded-full overflow-hidden">
+                                    <div 
+                                        class="h-full bg-health-500 transition-all duration-500 ease-out"
+                                        style="width: ${progress}%"
+                                    ></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Session Card -->
+                        <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden animate-fade-in">
+                            ${renderSessionHeader(session)}
+                            ${renderTabs()}
+                            <div class="p-6 md:p-8 min-h-[400px]">
+                                ${renderTabContent(session)}
+                            </div>
+                            ${session.id === 10 && state.activeTab === 'content' ? renderContact() : ''}
+                        </div>
+                    </div>
+
+                    <!-- Scroll to Top Button -->
+                    <button 
+                        id="scroll-to-top"
+                        onclick="document.getElementById('main-content').scrollTo({top: 0, behavior: 'smooth'})"
+                        class="fixed bottom-6 left-6 p-3 bg-health-600 text-white rounded-full shadow-lg hover:bg-health-700 transition-all duration-300 opacity-0 invisible translate-y-10 z-50"
+                    >
+                        <i data-lucide="arrow-up" class="w-6 h-6"></i>
+                    </button>
+                </main>
+            `;
+        }
+
+        // Add scroll event listener to toggle button visibility
+        document.addEventListener('click', (e) => {
+             // Re-attach listener if lost due to re-render, or handle globally
+             const mainContent = document.getElementById('main-content');
+             if(mainContent) {
+                 mainContent.onscroll = () => {
+                    const btn = document.getElementById('scroll-to-top');
+                    if (btn) {
+                        if (mainContent.scrollTop > 300) {
+                            btn.classList.remove('opacity-0', 'invisible', 'translate-y-10');
+                        } else {
+                            btn.classList.add('opacity-0', 'invisible', 'translate-y-10');
+                        }
+                    }
+                 };
+             }
+        });
+        
+        // Initial attach
+        setTimeout(() => {
+             const mainContent = document.getElementById('main-content');
+             if(mainContent) {
+                 mainContent.onscroll = () => {
+                    const btn = document.getElementById('scroll-to-top');
+                    if (btn) {
+                        if (mainContent.scrollTop > 300) {
+                            btn.classList.remove('opacity-0', 'invisible', 'translate-y-10');
+                        } else {
+                            btn.classList.add('opacity-0', 'invisible', 'translate-y-10');
+                        }
+                    }
+                 };
+             }
+        }, 100);
+
+        function renderSessionHeader(session) {
+            return `
+                <div class="h-48 md:h-64 w-full bg-slate-200 relative overflow-hidden">
+                    ${session.imageUrl ? `<img src="${session.imageUrl}" alt="${session.title}" class="w-full h-full object-cover" />` : ''}
+                    <div class="absolute inset-0 bg-gradient-to-t from-health-950/90 to-transparent flex items-end p-6 md:p-8">
+                        <div class="animate-fade-in-up">
+                            <span class="inline-block px-3 py-1 bg-health-500/20 backdrop-blur-md border border-health-400/30 text-white text-xs rounded-full mb-2 font-medium">جلسه ${session.id}</span>
+                            <h1 class="text-2xl md:text-3xl font-bold text-white shadow-sm">${session.title}</h1>
+                            <p class="text-health-50 mt-2 text-sm md:text-base max-w-2xl">${session.description}</p>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderTabs() {
+            const tabs = [
+                { id: 'content', icon: 'book-open', label: 'درسنامه' },
+                { id: 'visual', icon: 'eye', label: 'تحلیل تصویری' },
+                { id: 'video', icon: 'monitor-play', label: 'ویدیو آموزشی' },
+                { id: 'interactive', icon: 'brain-circuit', label: 'بازی و تعامل' },
+                { id: 'quiz', icon: 'check-square', label: 'آزمون' },
+            ];
+
+            const buttonsHtml = tabs.map(tab => {
+                const isActive = state.activeTab === tab.id;
+                const activeClass = isActive 
+                    ? 'border-health-600 text-health-800 bg-health-50/50' 
+                    : 'border-transparent text-slate-500 hover:text-health-600 hover:bg-slate-50';
+                const iconClass = isActive ? "text-health-600" : "";
+
+                return `
+                    <button
+                        onclick="app.setTab('${tab.id}')"
+                        class="flex-1 min-w-[100px] py-4 px-4 text-sm font-medium flex flex-col items-center gap-2 border-b-2 transition-all duration-300 ${activeClass}"
+                    >
+                        <i data-lucide="${tab.icon}" class="w-5 h-5 ${iconClass}"></i>
+                        <span class="whitespace-nowrap">${tab.label}</span>
+                    </button>
+                `;
+            }).join('');
+
+            return `<div class="flex border-b overflow-x-auto no-scrollbar">${buttonsHtml}</div>`;
+        }
+
+        function renderTabContent(session) {
+            switch (state.activeTab) {
+                case 'content': return renderContentTab(session);
+                case 'visual': return renderVisualTab(session);
+                case 'video': return renderVideoTab(session);
+                case 'interactive': return renderInteractiveTab(session);
+                case 'quiz': return renderQuizTab(session);
+                default: return '';
+            }
+        }
+
+        function renderContentTab(session) {
+            return `
+                <div class="prose prose-lg prose-slate max-w-none text-justify animate-fade-in">
+                    ${session.content}
+                    <div class="mt-8 flex justify-end">
+                        <button 
+                            onclick="app.setTab('visual')"
+                            class="px-6 py-2 bg-health-600 text-white rounded-lg hover:bg-health-700 transition-colors shadow-sm hover:shadow-md"
+                        >
+                            مرحله بعد: تحلیل تصویری
+                        </button>
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderVisualTab(session) {
+            return `
+                <div class="flex flex-col items-center justify-center space-y-6 animate-fade-in">
+                    <div class="bg-slate-100 p-2 rounded-xl w-full max-w-2xl shadow-inner relative group">
+                        <img 
+                            src="${session.imageUrl || "https://picsum.photos/800/600"}" 
+                            alt="Visual Analysis" 
+                            class="w-full rounded-lg transition-all duration-1000 ease-in-out ${state.visualRevealed ? 'filter-none' : 'blur-md grayscale'}"
+                        />
+                        ${!state.visualRevealed ? `
+                            <div class="absolute inset-0 flex items-center justify-center z-10">
+                                <button 
+                                    onclick="app.revealVisual()"
+                                    class="px-6 py-3 bg-health-600 text-white rounded-full shadow-lg hover:bg-health-700 transform hover:scale-105 transition-all flex items-center gap-2"
+                                >
+                                    <i data-lucide="eye" class="w-5 h-5"></i>
+                                    <span>کلیک برای تحلیل</span>
+                                </button>
+                            </div>
+                        ` : ''}
+                    </div>
+                    
+                    ${state.visualRevealed ? `
+                        <div class="max-w-2xl bg-health-50 p-6 rounded-xl border border-health-100 animate-fade-in-up w-full">
+                            <h4 class="font-bold text-health-900 mb-2 flex items-center gap-2">
+                                <i data-lucide="brain-circuit" class="w-5 h-5 text-health-600"></i>
+                                پرسش تحلیلی:
+                            </h4>
+                            <p class="text-health-800 leading-7">
+                                ${session.visualAnalysisPrompt || "به عناصر موجود در تصویر دقت کنید. چه پیامی به صورت پنهان منتقل می‌شود؟"}
+                            </p>
+                            <div class="mt-4">
+                                <textarea 
+                                    class="w-full p-3 border border-health-200 rounded-lg text-sm focus:ring-2 focus:ring-health-500 outline-none bg-white" 
+                                    placeholder="تحلیل خود را اینجا بنویسید..."
+                                    rows="3"
+                                ></textarea>
+                            </div>
+                        </div>
+                    ` : ''}
+                    <div class="w-full flex justify-end mt-4">
+                        <button 
+                            onclick="app.setTab('video')"
+                            class="px-6 py-2 bg-health-600 text-white rounded-lg hover:bg-health-700 transition-colors shadow-sm hover:shadow-md"
+                        >
+                            مرحله بعد: ویدیو
+                        </button>
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderVideoTab(session) {
+            return `
+                <div class="flex flex-col items-center animate-fade-in">
+                    <div class="w-full max-w-3xl bg-slate-900 rounded-xl overflow-hidden shadow-lg mb-6">
+                        ${session.videoUrl ? `
+                            <div class="aparat-container">
+                                <iframe 
+                                    src="${session.videoUrl}" 
+                                    frameBorder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                    allowFullScreen
+                                    title="${session.title}"
+                                    webkitallowfullscreen="true"
+                                    mozallowfullscreen="true"
+                                ></iframe>
+                            </div>
+                        ` : `
+                            <div class="flex items-center justify-center aspect-video text-slate-400 flex-col gap-3 p-12">
+                                <i data-lucide="monitor-play" class="w-12 h-12"></i>
+                                <p>ویدیو برای این جلسه بارگذاری نشده است.</p>
+                            </div>
+                        `}
+                    </div>
+                    <p class="text-slate-600 text-center max-w-2xl mb-8">
+                        ویدیو را با دقت تماشا کنید. نکات کلیدی در آزمون پایانی مورد پرسش قرار می‌گیرند.
+                    </p>
+                    <div class="w-full flex justify-end">
+                        <button 
+                            onclick="app.setTab('interactive')"
+                            class="px-6 py-2 bg-health-600 text-white rounded-lg hover:bg-health-700 transition-colors shadow-sm hover:shadow-md"
+                        >
+                            مرحله بعد: بازی
+                        </button>
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderInteractiveTab(session) {
+            if (!session.factOrMyth || session.factOrMyth.length === 0) {
+                return `
+                    <div class="animate-fade-in">
+                        <div class="bg-slate-50 border-2 border-dashed border-slate-200 rounded-xl p-12 text-center text-slate-400">
+                            <i data-lucide="brain-circuit" class="w-12 h-12 mx-auto mb-4 opacity-50"></i>
+                            <p>بازی تعاملی برای این جلسه در دسترس نیست.</p>
+                        </div>
+                        <div class="w-full flex justify-end mt-8">
+                            <button onclick="app.setTab('quiz')" class="px-6 py-2 bg-health-600 text-white rounded-lg hover:bg-health-700 transition-colors shadow-sm hover:shadow-md">
+                                مرحله بعد: آزمون
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }
+
+            const { currentIndex, score, finished, feedback } = state.game;
+            const items = session.factOrMyth;
+
+            if (finished) {
+                return `
+                    <div class="bg-gradient-to-br from-health-50 to-emerald-50 p-8 rounded-xl text-center border border-health-100 animate-fade-in">
+                        <h3 class="text-2xl font-bold text-health-900 mb-4">پایان بازی!</h3>
+                        <p class="text-lg text-health-700 mb-6">
+                            امتیاز شما: <span class="font-bold text-2xl">${score}</span> از ${items.length}
+                        </p>
+                        <button 
+                            onclick="app.resetGame()"
+                            class="px-6 py-2 bg-health-600 text-white rounded-lg hover:bg-health-700 transition shadow-lg shadow-health-200"
+                        >
+                            شروع مجدد
+                        </button>
+                        <div class="w-full flex justify-center mt-8">
+                            <button onclick="app.setTab('quiz')" class="px-6 py-2 bg-health-600 text-white rounded-lg hover:bg-health-700 transition-colors shadow-sm hover:shadow-md">
+                                مرحله بعد: آزمون
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }
+
+            const currentItem = items[currentIndex];
+            const progress = ((currentIndex) / items.length) * 100;
+
+            return `
+                <div class="max-w-2xl mx-auto animate-fade-in">
+                    <div class="mb-6 text-center">
+                        <h3 class="text-xl font-bold text-health-800 mb-2">چالش واقعیت یا شایعه</h3>
+                        <p class="text-slate-600">کارتهای زیر را بر اساس واقعیت یا شایعه بودن دسته‌بندی کنید.</p>
+                    </div>
+
+                    <div class="relative bg-white rounded-2xl shadow-lg border border-slate-200 overflow-hidden min-h-[300px] flex flex-col">
+                        <!-- Progress Bar -->
+                        <div class="h-2 bg-slate-100 w-full">
+                            <div class="h-full bg-health-500 transition-all duration-300" style="width: ${progress}%"></div>
+                        </div>
+
+                        <div class="flex-1 p-8 flex flex-col items-center justify-center text-center animate-fade-in">
+                            <div class="mb-6">
+                                <span class="bg-health-100 text-health-700 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
+                                    سوال ${currentIndex + 1} از ${items.length}
+                                </span>
+                            </div>
+                            
+                            <h4 class="text-xl md:text-2xl font-bold text-slate-800 leading-normal mb-8">
+                                ${currentItem.statement}
+                            </h4>
+
+                            ${feedback === null ? `
+                                <div class="flex gap-4 w-full max-w-md justify-center">
+                                    <button
+                                        onclick="app.handleGameGuess(true)"
+                                        class="flex-1 py-4 px-6 bg-emerald-50 border-2 border-emerald-200 text-emerald-700 rounded-xl hover:bg-emerald-100 hover:border-emerald-300 transition flex flex-col items-center gap-2"
+                                    >
+                                        <i data-lucide="thumbs-up" class="w-6 h-6"></i>
+                                        <span class="font-bold">واقعیت است</span>
+                                    </button>
+                                    <button
+                                        onclick="app.handleGameGuess(false)"
+                                        class="flex-1 py-4 px-6 bg-rose-50 border-2 border-rose-200 text-rose-700 rounded-xl hover:bg-rose-100 hover:border-rose-300 transition flex flex-col items-center gap-2"
+                                    >
+                                        <i data-lucide="thumbs-down" class="w-6 h-6"></i>
+                                        <span class="font-bold">شایعه است</span>
+                                    </button>
+                                </div>
+                            ` : `
+                                <div class="w-full p-4 rounded-xl border ${feedback === 'correct' ? 'bg-green-50 border-green-200' : 'bg-red-50 border-red-200'} animate-fade-in-up">
+                                    <div class="flex items-center justify-center gap-2 mb-2 font-bold text-lg">
+                                        ${feedback === 'correct' ? `
+                                            <span class="text-green-600 flex items-center gap-2"><i data-lucide="check"></i> صحیح!</span>
+                                        ` : `
+                                            <span class="text-red-600 flex items-center gap-2"><i data-lucide="x"></i> اشتباه!</span>
+                                        `}
+                                    </div>
+                                    <p class="text-slate-700 text-sm">${currentItem.explanation}</p>
+                                    <div class="mt-4 text-xs text-slate-400">سوال بعدی در حال بارگذاری...</div>
+                                </div>
+                            `}
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderQuizTab(session) {
+            const questions = session.quiz;
+            const { userAnswers, submitted } = state.quiz;
+            const isCompleted = state.completedSessions.includes(session.id);
+
+            if (!questions || questions.length === 0) {
+                return `
+                    <div class="text-center p-8 text-slate-500 bg-slate-50 rounded-lg animate-fade-in">
+                        آزمونی برای این جلسه تعریف نشده است.
+                    </div>
+                `;
+            }
+
+            const questionsHtml = questions.map((q, qIdx) => {
+                const optionsHtml = q.options.map((opt, oIdx) => {
+                    let btnClass = "w-full text-right p-4 rounded-lg border-2 transition-all flex items-center justify-between ";
+                    let iconHtml = '';
+
+                    if (submitted) {
+                        if (oIdx === q.correctIndex) {
+                            btnClass += "bg-green-100 border-green-500 text-green-900";
+                            iconHtml = `<i data-lucide="check-circle" class="w-5 h-5 text-green-600"></i>`;
+                        } else if (userAnswers[qIdx] === oIdx && oIdx !== q.correctIndex) {
+                            btnClass += "bg-red-50 border-red-300 text-red-900";
+                            iconHtml = `<i data-lucide="alert-circle" class="w-5 h-5 text-red-600"></i>`;
+                        } else {
+                            btnClass += "bg-slate-50 border-transparent text-slate-400 opacity-50";
+                        }
+                    } else {
+                        if (userAnswers[qIdx] === oIdx) {
+                            btnClass += "bg-health-50 border-health-500 text-health-900";
+                        } else {
+                            btnClass += "bg-white border-slate-200 hover:bg-slate-50 text-slate-700";
+                        }
+                    }
+
+                    return `
+                        <button
+                            onclick="app.handleQuizSelect(${qIdx}, ${oIdx})"
+                            class="${btnClass}"
+                            ${submitted ? 'disabled' : ''}
+                        >
+                            <span>${opt}</span>
+                            ${iconHtml}
+                        </button>
+                    `;
+                }).join('');
+
+                return `
+                    <div class="bg-white border rounded-xl p-6 shadow-sm">
+                        <h4 class="font-bold text-lg mb-4 flex gap-2">
+                            <span class="text-health-500">${qIdx + 1}.</span> ${q.text}
+                        </h4>
+                        <div class="space-y-3">
+                            ${optionsHtml}
+                        </div>
+                        ${submitted ? `
+                            <div class="mt-4 p-4 bg-blue-50 text-blue-800 rounded-lg text-sm leading-6">
+                                <strong>توضیح:</strong> ${q.explanation}
+                            </div>
+                        ` : ''}
+                    </div>
+                `;
+            }).join('');
+
+            return `
+                <div class="space-y-8 max-w-3xl mx-auto animate-fade-in">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-xl font-bold text-health-900">آزمون ارزشیابی</h3>
+                        ${!submitted ? `
+                            <span class="text-sm text-slate-500">${userAnswers.filter(a => a !== -1).length} از ${questions.length} پاسخ داده شده</span>
+                        ` : ''}
+                    </div>
+
+                    ${questionsHtml}
+
+                    <div class="flex justify-end pt-4">
+                        ${!submitted ? `
+                            <button 
+                                onclick="app.submitQuiz()"
+                                class="px-8 py-3 bg-health-700 text-white font-bold rounded-lg shadow hover:bg-health-800 transition-colors flex items-center gap-2"
+                            >
+                                ثبت پاسخ‌ها
+                            </button>
+                        ` : `
+                            <button 
+                                onclick="app.resetQuiz()"
+                                class="px-8 py-3 bg-slate-600 text-white font-bold rounded-lg shadow hover:bg-slate-700 transition-colors flex items-center gap-2"
+                            >
+                                <i data-lucide="arrow-left" class="w-[18px] h-[18px]"></i>
+                                آزمون مجدد
+                            </button>
+                        `}
+                    </div>
+
+                    ${isCompleted ? `
+                        <div class="mt-8 bg-green-50 border border-green-200 rounded-xl p-6 text-center animate-fade-in-up">
+                            <div class="inline-flex items-center justify-center w-12 h-12 bg-green-100 rounded-full text-green-600 mb-3">
+                                <i data-lucide="check-square" class="w-6 h-6"></i>
+                            </div>
+                            <h4 class="text-green-800 font-bold text-lg mb-1">جلسه تکمیل شد!</h4>
+                            <p class="text-green-700 text-sm">شما این جلسه را با موفقیت گذراندید.</p>
+                        </div>
+                    ` : ''}
+                </div>
+            `;
+        }
+
+        function renderSessionSummaryCard(session) {
+            // Extract key takeaways from content (simplified for this example)
+            // In a real app, this might be a separate field in the session object
+            const summaryMatch = session.content.match(/<strong class="text-health-900 block mb-2 text-lg">خلاصه (جلسه|مدیریتی)<\/strong>\s*<p.*?>(.*?)<\/p>/s);
+            const summaryText = summaryMatch ? summaryMatch[1] : session.description;
+
+            return `
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow duration-300 flex flex-col h-full">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-full bg-health-50 flex items-center justify-center text-health-600 font-bold text-sm">
+                            ${session.id}
+                        </div>
+                        <h3 class="font-bold text-slate-800 text-lg line-clamp-1" title="${session.title}">${session.title}</h3>
+                    </div>
+                    <p class="text-slate-600 text-sm leading-relaxed flex-grow mb-4 line-clamp-4">
+                        ${summaryText.replace(/<[^>]*>/g, '')}
+                    </p>
+                    <button 
+                        onclick="app.selectSession(${session.id})"
+                        class="text-health-600 text-sm font-medium hover:text-health-700 flex items-center gap-1 mt-auto self-end"
+                    >
+                        مشاهده کامل
+                        <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                    </button>
+                </div>
+            `;
+        }
+
+        function renderContact() {
+            return `
+                <div class="bg-slate-900 text-white p-12 text-center mt-12">
+                    <h2 class="text-3xl font-bold mb-4">ارتباط با ما</h2>
+                    <p class="text-slate-400 mb-8">برای همکاری‌های علمی و پژوهشی</p>
+                    <div class="flex justify-center gap-6">
+                        <a href="mailto:healcono@gmail.com" class="flex items-center gap-2 text-emerald-400 hover:text-emerald-300">
+                            <i data-lucide="mail"></i> healcono@gmail.com
+                        </a>
+                        <a href="#" class="flex items-center gap-2 text-emerald-400 hover:text-emerald-300">
+                            <i data-lucide="instagram"></i> @healthcono
+                        </a>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Start App
+        init();
+
+    </script>
+</body>
+</html>
